@@ -1,0 +1,9 @@
+// lascade-lib index.ts
+
+function abc(aStr: string): string {
+	const rStr = `abc ${aStr}`;
+	return rStr;
+}
+
+export { abc };
+//export * from './recipeZod.ts';
