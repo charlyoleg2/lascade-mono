@@ -1,0 +1,55 @@
+{
+	"name": "lascade-mono",
+	"version": "0.1.0",
+	"description": "The mono-repo for the Lascade eco-system",
+	"private": true,
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/charlyoleg2/lascade-mono.git"
+	},
+	"homepage": "https://charlyoleg2.github.io/lascade-mono/",
+	"author": "charlyoleg2",
+	"license": "ISC",
+	"keywords": [
+		"lascade",
+		"dage",
+		"shuffle"
+	],
+	"type": "module",
+	"workspaces": [
+		"pkg/*"
+	],
+	"scripts": {
+		"lascade-lib:ci": "npm -w lascade-lib run ci",
+		"lascade-lib:clean": "npm -w lascade-lib run clean",
+		"lascade-lib:version": "npm -w lascade-lib version patch",
+		"lascade-ui:dev": "npm -w lascade-ui run dev",
+		"lascade-ui:ci": "npm -w lascade-ui run ci",
+		"lascade-ui:clean": "npm -w lascade-ui run clean",
+		"lascade-ui:preview": "npm -w lascade-ui run preview",
+		"lascade-ui:version": "npm -w lascade-ui version patch",
+		"lascade-srv:ci": "npm -w lascadec run ci",
+		"lascade-srv:copy_public": "npm -w lascade-srv run copy_public",
+		"lascade-srv:run": "npm -w lascade-srv run run",
+		"lascade-srv:clean": "npm -w lascade-srv run clean",
+		"lascade-srv:version": "npm -w lascade-srv version patch",
+		"lascade-srv:publish": "npm -w lascade-srv publish --provenance",
+		"ci": "run-s lascade-lib:ci lascade-ui:ci lascade-srv:ci",
+		"ci2": "run-s lascade-ui:ci",
+		"clean-root": "rimraf tmp output output2 build",
+		"clean": "run-s clean-root lascade-lib:clean lascade-ui:clean lascade-srv:clean",
+		"preview": "run-p lascade-ui:preview",
+		"run": "run-s lascade-srv:run",
+		"versions": "run-s lascade-lib:version lascade-ui:version lascade-srv:version",
+		"gh-publish": "run-s lascade-srv:publish",
+		"ls-workspaces": "npm -ws exec -c pwd",
+		"ls-pkg": "ls -la pkg"
+	},
+	"devDependencies": {
+		"npm-run-all2": "^9.1.0",
+		"rimraf": "^6.1.6"
+	},
+	"allowScripts": {
+		"esbuild@0.28.2": true
+	}
+}
