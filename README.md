@@ -23,11 +23,11 @@ Concept
 
 The *Lascade* eco-system helps to organize and run the following process:
 
-- citoyen identification
-- collecteur connections
-- certification mutuelle
+- carte d'identité
+- connections aux collecteurs
+- certifications mutuelles
 - calcul du hasard
-- confirmation et control des resultats
+- confirmation et contrôle des résultats
 
 
 Links
