@@ -1,7 +1,7 @@
 // index.test.ts
 
 import { describe, it, expect } from 'vitest';
-import * as dut from './index.ts'
+import * as dut from './index.ts';
 
 describe('lascade-lib suit', () => {
 	it('dummy', () => {
