@@ -22,6 +22,9 @@
 		"github-pages-fix": "touch build/.nojekyll",
 		"clean": "rimraf .svelte-kit build"
 	},
+	"dependencies": {
+		"lascade-lib": "^0.1.0"
+	},
 	"devDependencies": {
 		"@eslint/js": "^10.0.1",
 		"@mdsvex/plugin-anchors": "^0.1.1",
