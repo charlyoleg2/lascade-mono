@@ -1,0 +1,32 @@
+<script lang="ts">
+	import { resolve } from '$app/paths';
+</script>
+
+<section>
+	<a href={resolve('/')}>Citoyen</a>
+	<a href={resolve('/doc')}>Doc</a>
+	<a href={resolve('/collecteur')}>Collecteur</a>
+</section>
+
+<style>
+	section > a {
+		text-decoration: none;
+		color: darkblue;
+		padding: 0.5rem 2rem 0.5rem;
+		margin: 0.5rem;
+		border-radius: 0.5rem;
+		background-color: lightblue;
+	}
+	section {
+		display: flex;
+		flex-direction: row;
+		flex-wrap: nowrap;
+		justify-content: space-around;
+		align-items: strech;
+		gap: 2rem;
+		margin: 0;
+		border-radius: 0;
+		padding: 0.5rem;
+		background-color: blue;
+	}
+</style>

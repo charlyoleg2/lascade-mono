@@ -1,17 +1,25 @@
 <script lang="ts">
 	import CarteIdentite from './CarteIdentite.svelte';
+	import Menu from './Menu.svelte';
+	import Footy from './Footy.svelte';
 </script>
 
-<h1>[C1] Cartes d'identité</h1>
+<h1>Lascade citoyens</h1>
+
+<h2>[C1] Cartes d'identité</h2>
 <CarteIdentite />
 
-<h1>[C2] Connections aux Collecteurs</h1>
-<h1>[C3] Certifications mutuelles</h1>
-<h1>[C4] Calcul du hasard</h1>
-<h1>[C5] Confirmations et contrôles</h1>
+<h2>[C2] Connections aux Collecteurs</h2>
+<h2>[C3] Certifications mutuelles</h2>
+<h2>[C4] Calcul du hasard</h2>
+<h2>[C5] Confirmations et contrôles</h2>
+
+<Menu />
+<Footy />
 
 <style>
-	h1 {
+	h1,
+	h2 {
 		color: coral;
 	}
 </style>
