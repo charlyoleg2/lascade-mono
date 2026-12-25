@@ -1,0 +1,1 @@
+import{C as e,M as l,N as n,O as r,S as i,_ as a,h,p,w as c}from"../chunks/CZrupXtv.js";import{t}from"../chunks/2zPj6-8c.js";var u=a(`<h1> </h1> <p> </p>`,1);function d(a,d){n(d,!0);var f=u(),s=i(f),m=e(s,!0),o=c(s,2),g=e(o,!0);r(()=>{p(m,t.status),p(g,t.error?.message)}),h(a,f),l()}export{d as component};

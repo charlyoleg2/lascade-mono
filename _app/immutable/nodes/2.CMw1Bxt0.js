@@ -1,0 +1,1 @@
+import"../chunks/CZrupXtv.js";import{r as e}from"../chunks/DOwHMU-h.js";function t(t){e(t,{})}export{t as component};
