@@ -1,7 +1,7 @@
-import { page_data } from '@mdsvex/plugin-page-data';
+//import { page_data } from '@mdsvex/plugin-page-data';
 import { external_links } from '@mdsvex/plugin-external-links';
 import { toc } from '@mdsvex/plugin-toc';
-import { anchors } from '@mdsvex/plugin-anchors';
+//import { anchors } from '@mdsvex/plugin-anchors';
 import { figures } from '@mdsvex/plugin-figures';
 import { code_blocks } from '@mdsvex/plugin-code-blocks';
 import { mdsvex } from 'mdsvex';
@@ -14,7 +14,7 @@ export default defineConfig({
 		mdsvex({
 			heading_ids: true,
 			unwrap_images: true,
-			plugins: [code_blocks(), figures(), anchors(), toc(), external_links(), page_data()]
+			plugins: [code_blocks(), figures(), toc(), external_links()]
 		}),
 
 		sveltekit({
