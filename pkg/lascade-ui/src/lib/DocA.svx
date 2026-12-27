@@ -1,8 +1,6 @@
-## Les échelles territoriales
+## Procédure du tirage au sort
 
-![echelle_territoriale.svg](./svg/echelle_territoriale.svg)
-
-## L'espace évènementiel
+### L'espace évènementiel
 
 ![event_playground.svg](./svg/event_playground.svg)
 
@@ -23,8 +21,41 @@ Liste des organisateurs:
 
 total: 70 = 36+10+7+9*3
 
-## Constituion
+### Les étapes
 
-![parcours_elus.svg](./svg/parcours_elus.svg)
+1. carte d'identité
+2. connections aux collecteurs
+3. certifications mutuelles
+4. calcul du hasard
+5. confirmation et contrôle des résultats
+
+## Constitution
+
+### Les échelles territoriales
+
+![echelle_territoriale.svg](./svg/echelle_territoriale.svg)
+
+### Types d'organizations
+
+![types_d_organizations.svg](./svg/types_d_organizations.svg)
+
+### Pouvoir Législatif
+
+Les travaux législatifs et les grands projects sont menés par le binôme *élites* / *jury thématique*.
+
 ![parcours_elites.svg](./svg/parcours_elites.svg)
 ![initiatives.svg](./svg/initiatives.svg)
+
+### Pouvoir Local
+
+![parcours_elus.svg](./svg/parcours_elus.svg)
+
+### Institutions organiques
+
+![jury_permanent.svg](./svg/jury_permanent.svg)
+
+### Autres organisations
+
+Réflexions sur d'autres formes d'organisations.
+
+![autres_organizations.svg](./svg/autres_organizations.svg)
