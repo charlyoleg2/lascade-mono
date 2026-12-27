@@ -23,7 +23,6 @@
 		flex-wrap: nowrap;
 		justify-content: space-around;
 		align-items: strech;
-		gap: 2rem;
 		margin: 0;
 		border-radius: 0;
 		padding: 0.5rem;
