@@ -23,6 +23,7 @@
 
 <style>
 	section {
+		padding-top: 1rem;
 		padding-bottom: 10rem;
 		background-color: lightblue;
 	}

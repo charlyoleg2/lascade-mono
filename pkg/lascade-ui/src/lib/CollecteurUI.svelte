@@ -6,7 +6,7 @@
 <Menu />
 <h1>Lascade collecteur</h1>
 
-<Menu />
+<Menu bottom={true} />
 <Footy />
 
 <style>

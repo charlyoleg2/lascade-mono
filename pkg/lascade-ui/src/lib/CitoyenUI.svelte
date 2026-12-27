@@ -14,7 +14,7 @@
 <h2>[C4] Calcul du hasard</h2>
 <h2>[C5] Confirmations et contrôles</h2>
 
-<Menu />
+<Menu bottom={true} />
 <Footy />
 
 <style>

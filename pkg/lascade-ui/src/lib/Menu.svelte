@@ -1,8 +1,14 @@
 <script lang="ts">
 	import { resolve } from '$app/paths';
+
+	interface Props {
+		bottom?: boolean;
+	}
+
+	let { bottom = false }: Props = $props();
 </script>
 
-<section>
+<section class={{ bottom: bottom }}>
 	<a href={resolve('/')}>Citoyen</a>
 	<a href={resolve('/doc')}>Doc</a>
 	<a href={resolve('/collecteur')}>Collecteur</a>
@@ -27,5 +33,8 @@
 		border-radius: 0;
 		padding: 0.5rem;
 		background-color: blue;
+	}
+	section.bottom {
+		margin-top: 10rem;
 	}
 </style>

@@ -8,7 +8,7 @@
 <h1>Lascade documentation</h1>
 <DocA />
 
-<Menu />
+<Menu bottom={true} />
 <Footy />
 
 <style>

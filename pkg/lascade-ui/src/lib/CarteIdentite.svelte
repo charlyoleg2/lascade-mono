@@ -11,7 +11,7 @@
 
 <section>
 	<ol>
-		<li>Nom de famille d'usage: <input type="text" bind:value={familyName} /></li>
+		<li>Nom de famille d'usage:<br /><input type="text" bind:value={familyName} /></li>
 		<li>Nom de famille de naissance:</li>
 		<li>Prénom d'usage:</li>
 		<li>Autres Prénoms:</li>
