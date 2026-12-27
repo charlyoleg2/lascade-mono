@@ -8,6 +8,23 @@
 
 Liste des organisateurs:
 
-- collecteurs x36
-- animateurs x3
-- professeurs x10
+1. collecteurs x36 (= 12*3)
+2. animateurs x3
+3. helpeurs x7
+4. professeurs x10 (= 2*5)
+5. infirmerie x3
+6. kids club x3
+7. buvette x3
+8. propreté x3
+9. pompiers x3
+10. sécurité x3
+11. technique x3
+12. coordination x3
+
+total: 70 = 36+10+7+9*3
+
+## Constituion
+
+![parcours_elus.svg](./svg/parcours_elus.svg)
+![parcours_elites.svg](./svg/parcours_elites.svg)
+![initiatives.svg](./svg/initiatives.svg)
