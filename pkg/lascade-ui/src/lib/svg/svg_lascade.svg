@@ -23,9 +23,9 @@
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#d1d1d1"
      inkscape:document-units="px"
-     inkscape:zoom="1.4283557"
-     inkscape:cx="340.25138"
-     inkscape:cy="2267.2924"
+     inkscape:zoom="1.01"
+     inkscape:cx="361.38614"
+     inkscape:cy="4153.9604"
      inkscape:window-width="1853"
      inkscape:window-height="1131"
      inkscape:window-x="0"
@@ -34,6 +34,84 @@
      inkscape:current-layer="layer1" />
   <defs
      id="defs1">
+    <rect
+       x="37.805709"
+       y="4239.8403"
+       width="355.1099"
+       height="35.005286"
+       id="rect130" />
+    <rect
+       x="58.620719"
+       y="4265.0441"
+       width="157.82349"
+       height="56.708564"
+       id="rect129" />
+    <rect
+       x="419.98956"
+       y="4238.44"
+       width="32.925982"
+       height="23.453542"
+       id="rect128" />
+    <rect
+       x="419.98956"
+       y="4256.6428"
+       width="28.078102"
+       height="20.303066"
+       id="rect127" />
+    <rect
+       x="285.64314"
+       y="4250.3418"
+       width="47.272494"
+       height="29.754493"
+       id="rect126" />
+    <rect
+       x="274.7915"
+       y="4247.1914"
+       width="95.564431"
+       height="26.604017"
+       id="rect125" />
+    <rect
+       x="17.821782"
+       y="4014.8515"
+       width="148.51485"
+       height="35.643564"
+       id="rect124" />
+    <rect
+       x="416.91563"
+       y="4229.703"
+       width="69.999961"
+       height="42.574257"
+       id="rect123" />
+    <rect
+       x="340.59406"
+       y="4166.8097"
+       width="50.990099"
+       height="26.754641"
+       id="rect122" />
+    <rect
+       x="261.88119"
+       y="4170.297"
+       width="45.034442"
+       height="29.207921"
+       id="rect121" />
+    <rect
+       x="206.91562"
+       y="4151.9802"
+       width="63.876457"
+       height="31.683168"
+       id="rect120" />
+    <rect
+       x="125.24752"
+       y="4153.4653"
+       width="41.089109"
+       height="30.693069"
+       id="rect119" />
+    <rect
+       x="86.138614"
+       y="3881.1881"
+       width="189.60396"
+       height="31.188119"
+       id="rect22" />
     <rect
        x="46.039604"
        y="3547.0297"
@@ -1064,11 +1142,125 @@
        width="155.96828"
        height="100.40761"
        id="rect21-4-7" />
+    <rect
+       x="86.138611"
+       y="3881.188"
+       width="189.60396"
+       height="31.18812"
+       id="rect22-7" />
+    <rect
+       x="86.138611"
+       y="3881.188"
+       width="189.60396"
+       height="31.18812"
+       id="rect22-8" />
+    <rect
+       x="86.138611"
+       y="3881.188"
+       width="189.60396"
+       height="31.18812"
+       id="rect22-5" />
+    <rect
+       x="86.138611"
+       y="3881.188"
+       width="189.60396"
+       height="31.18812"
+       id="rect22-4" />
+    <rect
+       x="86.138611"
+       y="3881.188"
+       width="189.60396"
+       height="31.18812"
+       id="rect22-5-7" />
+    <rect
+       x="125.24752"
+       y="4153.4653"
+       width="41.089108"
+       height="30.693069"
+       id="rect119-8" />
+    <rect
+       x="125.24752"
+       y="4153.4653"
+       width="41.089108"
+       height="30.693069"
+       id="rect119-4" />
+    <rect
+       x="125.24752"
+       y="4153.4653"
+       width="41.089108"
+       height="30.693069"
+       id="rect119-3" />
+    <rect
+       x="125.24752"
+       y="4153.4653"
+       width="41.089108"
+       height="30.693069"
+       id="rect119-40" />
+    <rect
+       x="125.24752"
+       y="4153.4653"
+       width="41.089108"
+       height="30.693069"
+       id="rect119-5" />
+    <rect
+       x="274.7915"
+       y="4247.1914"
+       width="95.56443"
+       height="26.604017"
+       id="rect125-4" />
+    <rect
+       x="285.64313"
+       y="4250.3418"
+       width="47.272495"
+       height="29.754494"
+       id="rect126-8" />
+    <rect
+       x="285.64313"
+       y="4250.3418"
+       width="47.272495"
+       height="29.754494"
+       id="rect126-6" />
+    <rect
+       x="285.64313"
+       y="4250.3418"
+       width="47.272495"
+       height="29.754494"
+       id="rect126-6-7" />
   </defs>
   <g
      inkscape:label="Layer 1"
      inkscape:groupmode="layer"
      id="layer1">
+    <rect
+       style="fill:#ffffff;stroke:#ffffff;stroke-width:0.264583"
+       id="rect131"
+       width="156.91624"
+       height="110.81062"
+       x="0.785891"
+       y="1003.5828"
+       inkscape:export-filename="calendrier.svg"
+       inkscape:export-xdpi="96"
+       inkscape:export-ydpi="96" />
+    <path
+       style="fill:#000000;stroke:#cccccc;stroke-width:0.264583"
+       d="m 48.528711,1057.9665 v -7.8353"
+       id="path124-91" />
+    <path
+       style="fill:#000000;stroke:#cccccc;stroke-width:0.2645833"
+       d="m 51.042251,1057.9665 v -7.8353"
+       id="path124" />
+    <path
+       style="fill:#000000;stroke:#cccccc;stroke-width:0.264583"
+       d="m 53.555791,1060.6124 v -10.4812"
+       id="path124-9" />
+    <path
+       style="fill:#000000;stroke:#cccccc;stroke-width:0.264583"
+       d="m 56.201624,1063.2583 v -13.1271"
+       id="path124-9-6" />
+    <path
+       style="fill:#000000;stroke:#cccccc;stroke-width:0.264583"
+       d="m 58.847458,1065.9042 v -15.8754"
+       id="path124-9-6-5" />
     <rect
        style="fill:#ffffff;stroke:#ffffff;stroke-width:0.264583"
        id="rect48"
@@ -1112,19 +1304,19 @@
        y="0"><tspan
          x="244.07724"
          y="3264.6359"
-         id="tspan3">Conseil
+         id="tspan2">Conseil
 </tspan><tspan
          x="227.93655"
          y="3282.9694"
-         id="tspan4">disciplinaire
+         id="tspan118">disciplinaire
 </tspan><tspan
          x="238.81189"
          y="3301.3029"
-         id="tspan5">régional 
+         id="tspan131">régional 
 </tspan><tspan
          x="240.97523"
          y="3319.6364"
-         id="tspan6">des élus</tspan></text>
+         id="tspan132">des élus</tspan></text>
     <rect
        style="fill:#ffffff;stroke:#ffffff;stroke-width:0.529167"
        id="rect73"
@@ -1266,7 +1458,7 @@
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect4-6-2-4-11);display:inline;fill:#000000;stroke:none"><tspan
          x="320.76562"
          y="494.01479"
-         id="tspan7">France</tspan></text>
+         id="tspan133">France</tspan></text>
     <path
        style="fill:none;stroke:#d4aa00;stroke-width:0.264582"
        d="M 33.292959,41.214171 H 86.209622"
@@ -1278,7 +1470,7 @@
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect6-9-98);display:inline;fill:#000000;stroke:none"><tspan
          x="23.875"
          y="369.6144"
-         id="tspan8">Jury</tspan></text>
+         id="tspan134">Jury</tspan></text>
     <text
        xml:space="preserve"
        transform="matrix(0.2645833,0,0,0.2645833,-25.909414,-78.061752)"
@@ -1286,7 +1478,7 @@
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect4-6-2-4-1);display:inline;fill:#000000;stroke:none"><tspan
          x="320.76562"
          y="494.01479"
-         id="tspan9">Régions</tspan></text>
+         id="tspan135">Régions</tspan></text>
     <path
        style="fill:none;stroke:#d45500;stroke-width:0.264583"
        d="M 82.90233,54.443336 H 99.438787"
@@ -1302,7 +1494,7 @@
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect4-4-9-2);display:inline;fill:#000000;stroke:none"><tspan
          x="320.76562"
          y="494.01479"
-         id="tspan10">Élus</tspan></text>
+         id="tspan136">Élus</tspan></text>
     <text
        xml:space="preserve"
        transform="matrix(0.2645833,0,0,0.2645833,29.439927,-45.016834)"
@@ -1310,7 +1502,7 @@
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect6-9-9);display:inline;fill:#000000;stroke:none"><tspan
          x="23.875"
          y="369.6144"
-         id="tspan11">Jury</tspan></text>
+         id="tspan137">Jury</tspan></text>
     <text
        xml:space="preserve"
        transform="scale(0.2645833)"
@@ -1318,7 +1510,7 @@
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect1);display:inline;fill:#000000"><tspan
          x="25.482422"
          y="43.924945"
-         id="tspan12">src_lascade.svg</tspan></text>
+         id="tspan138">src_lascade.svg</tspan></text>
     <text
        xml:space="preserve"
        transform="matrix(0.2645833,0,0,0.2645833,9.8703544,-25.786297)"
@@ -1326,7 +1518,7 @@
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect3);display:inline;fill:#000000;stroke:none"><tspan
          x="74.537109"
          y="547.2101"
-         id="tspan13">Citoyens</tspan></text>
+         id="tspan139">Citoyens</tspan></text>
     <text
        xml:space="preserve"
        transform="matrix(0.2645833,0,0,0.2645833,2.5514904,-24.411711)"
@@ -1334,7 +1526,7 @@
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect4);display:inline;fill:#000000;stroke:none"><tspan
          x="320.76562"
          y="494.01479"
-         id="tspan14">Élus</tspan></text>
+         id="tspan140">Élus</tspan></text>
     <text
        xml:space="preserve"
        transform="matrix(0.2645833,0,0,0.2645833,-28.984749,-37.640875)"
@@ -1342,7 +1534,7 @@
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect4-6);display:inline;fill:#000000;stroke:none"><tspan
          x="320.76562"
          y="494.01479"
-         id="tspan15">Communes</tspan></text>
+         id="tspan141">Communes</tspan></text>
     <text
        xml:space="preserve"
        transform="matrix(0.2645833,0,0,0.2645833,-26.315635,-50.790467)"
@@ -1350,7 +1542,7 @@
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect4-6-2);display:inline;fill:#000000;stroke:none"><tspan
          x="320.76562"
          y="494.01479"
-         id="tspan16">Cantons</tspan></text>
+         id="tspan142">Cantons</tspan></text>
     <text
        xml:space="preserve"
        transform="matrix(0.2645833,0,0,0.2645833,-31.730246,-64.832587)"
@@ -1358,7 +1550,7 @@
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect4-6-2-4);display:inline;fill:#000000;stroke:none"><tspan
          x="320.76562"
          y="494.01479"
-         id="tspan17">Départements</tspan></text>
+         id="tspan143">Départements</tspan></text>
     <text
        xml:space="preserve"
        transform="matrix(0.2645833,0,0,0.2645833,29.792416,-18.421854)"
@@ -1366,7 +1558,7 @@
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect6);display:inline;fill:#000000;stroke:none"><tspan
          x="23.875"
          y="369.6144"
-         id="tspan18">Jury</tspan></text>
+         id="tspan144">Jury</tspan></text>
     <rect
        style="fill:#ffeeaa;stroke:#999999;stroke-width:0.264583"
        id="rect5-6-3-9-7"
@@ -1385,7 +1577,7 @@
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect7);display:inline;fill:#000000;stroke:none"><tspan
          x="201.95117"
          y="440.18276"
-         id="tspan19"> Quartiers</tspan></text>
+         id="tspan145"> Quartiers</tspan></text>
     <text
        xml:space="preserve"
        transform="matrix(0.2645833,0,0,0.2645833,2.3987325,-37.238693)"
@@ -1393,7 +1585,7 @@
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect4-4);display:inline;fill:#000000;stroke:none"><tspan
          x="320.76562"
          y="494.01479"
-         id="tspan20">Élus</tspan></text>
+         id="tspan146">Élus</tspan></text>
     <path
        style="fill:none;stroke:#d45500;stroke-width:0.264583"
        d="M 49.829419,80.901662 H 99.438787"
@@ -1421,7 +1613,7 @@
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect4-4-6);display:inline;fill:#000000;stroke:none"><tspan
          x="320.76562"
          y="494.01479"
-         id="tspan21">Élus</tspan></text>
+         id="tspan147">Élus</tspan></text>
     <text
        xml:space="preserve"
        transform="matrix(0.2645833,0,0,0.2645833,2.5960006,-63.809405)"
@@ -1429,7 +1621,7 @@
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect4-4-9);display:inline;fill:#000000;stroke:none"><tspan
          x="320.76562"
          y="494.01479"
-         id="tspan22">Élus</tspan></text>
+         id="tspan148">Élus</tspan></text>
     <text
        xml:space="preserve"
        transform="matrix(0.2645833,0,0,0.2645833,29.439932,-31.787669)"
@@ -1437,7 +1629,7 @@
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect6-9);display:inline;fill:#000000;stroke:none"><tspan
          x="23.875"
          y="369.6144"
-         id="tspan23">Jury</tspan></text>
+         id="tspan149">Jury</tspan></text>
     <path
        style="fill:none;stroke:#d4aa00;stroke-width:0.264582"
        d="M 33.160671,120.58916 H 86.077332"
@@ -1867,7 +2059,7 @@
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect14);display:inline;fill:#000000;stroke:none"><tspan
          x="105.87891"
          y="579.06362"
-         id="tspan24">académie-1</tspan></text>
+         id="tspan150">académie-1</tspan></text>
     <text
        xml:space="preserve"
        transform="matrix(0.2645833,0,0,0.2645833,81.827376,1.5056607)"
@@ -1875,7 +2067,7 @@
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect14-0);display:inline;fill:#000000;stroke:none"><tspan
          x="105.87891"
          y="579.06362"
-         id="tspan25">académie-2</tspan></text>
+         id="tspan151">académie-2</tspan></text>
     <path
        style="fill:#000000;stroke:#000000;stroke-width:0.264583;marker-end:url(#ArrowWide)"
        d="m 41.465376,154.39953 3.03405,10.1135"
@@ -1899,7 +2091,7 @@
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect15);display:inline;fill:#000000;stroke:none"><tspan
          x="207.04883"
          y="544.66323"
-         id="tspan26">infirmerie</tspan></text>
+         id="tspan152">infirmerie</tspan></text>
     <text
        xml:space="preserve"
        transform="matrix(0.2645833,0,0,0.2645833,1.5170259,9.1021555)"
@@ -1907,7 +2099,7 @@
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect16);display:inline;fill:#000000;stroke:none"><tspan
          x="324.26953"
          y="551.03237"
-         id="tspan27">kids club</tspan></text>
+         id="tspan153">kids club</tspan></text>
     <text
        xml:space="preserve"
        transform="matrix(0.2645833,0,0,0.2645833,-4.8177207,-39.442674)"
@@ -1915,7 +2107,7 @@
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect17);display:inline;fill:#000000;stroke:none"><tspan
          x="59.884766"
          y="930.72768"
-         id="tspan28">toilettes</tspan></text>
+         id="tspan154">toilettes</tspan></text>
     <text
        xml:space="preserve"
        transform="matrix(0.2645833,0,0,0.2645833,79.559581,-36.408622)"
@@ -1923,7 +2115,7 @@
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect18);display:inline;fill:#000000;stroke:none"><tspan
          x="214.05664"
          y="921.80776"
-         id="tspan29">buvettes</tspan></text>
+         id="tspan155">buvettes</tspan></text>
     <text
        xml:space="preserve"
        transform="matrix(0.2645833,0,0,0.2645833,-16.489013,172.14183)"
@@ -1931,7 +2123,7 @@
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect4-4-9-2-5);display:inline;fill:#000000;stroke:none"><tspan
          x="320.76562"
          y="494.01479"
-         id="tspan30">Élus de Région</tspan></text>
+         id="tspan156">Élus de Région</tspan></text>
     <text
        xml:space="preserve"
        transform="matrix(0.2645833,0,0,0.2645833,-16.708269,185.65914)"
@@ -1939,7 +2131,7 @@
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect4-4-6-2);display:inline;fill:#000000;stroke:none"><tspan
          x="320.76562"
          y="494.01479"
-         id="tspan31">Élus de Canton</tspan></text>
+         id="tspan157">Élus de Canton</tspan></text>
     <rect
        style="fill:#d7eef4;stroke:#999999;stroke-width:0.264584"
        id="rect5-6-3-9-7-7"
@@ -1954,7 +2146,7 @@
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect4-3);display:inline;fill:#000000;stroke:none"><tspan
          x="320.76562"
          y="494.01479"
-         id="tspan32">Élus de Quartier</tspan></text>
+         id="tspan158">Élus de Quartier</tspan></text>
     <rect
        style="fill:#afdde9;stroke:#999999;stroke-width:0.264584"
        id="rect5-6-3-9-7-7-9"
@@ -1976,7 +2168,7 @@
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect4-4-1-9);display:inline;fill:#000000;stroke:none"><tspan
          x="320.76562"
          y="494.01479"
-         id="tspan33">Élus de Département</tspan></text>
+         id="tspan159">Élus de Département</tspan></text>
     <text
        xml:space="preserve"
        transform="matrix(0.2645833,0,0,0.2645833,-22.108868,212.46873)"
@@ -1984,7 +2176,7 @@
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect4-4-1);display:inline;fill:#000000;stroke:none"><tspan
          x="320.76562"
          y="494.01479"
-         id="tspan34">Élus de Commune</tspan></text>
+         id="tspan160">Élus de Commune</tspan></text>
     <path
        style="fill:none;stroke:#000000;stroke-width:0.264583;marker-end:url(#ArrowWide)"
        d="m 106.52796,351.2656 c 0,0 2.44366,0.0651 3.19818,-0.89497 0.63842,-0.81231 0.609,-2.19918 0.492,-3.3119 -0.0771,-0.73313 -0.30843,-1.5243 -0.76533,-2.01391 -0.76662,-0.82149 -2.92485,-1.13116 -2.92485,-1.13116"
@@ -1997,11 +2189,11 @@
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect20);display:inline;fill:#000000;stroke:none"><tspan
          x="421.64648"
          y="1312.9718"
-         id="tspan35">se présente
+         id="tspan161">se présente
 </tspan><tspan
          x="421.64648"
          y="1331.3052"
-         id="tspan36">avec son bilan</tspan></text>
+         id="tspan162">avec son bilan</tspan></text>
     <path
        style="fill:none;stroke:#000000;stroke-width:0.264583;marker-end:url(#ArrowWide-56)"
        d="m 106.52796,338.43677 c 0,0 2.44366,0.0651 3.19818,-0.89497 0.63842,-0.81231 0.609,-2.19918 0.492,-3.3119 -0.0771,-0.73313 -0.30843,-1.5243 -0.76533,-2.01391 -0.76662,-0.82149 -2.92485,-1.13116 -2.92485,-1.13116"
@@ -2024,15 +2216,15 @@
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect5);display:inline;fill:#000000"><tspan
          x="161.38672"
          y="1397.5031"
-         id="tspan37">assemblées
+         id="tspan163">assemblées
 </tspan><tspan
          x="161.38672"
          y="1415.8364"
-         id="tspan38">renouvelées par cinquième
+         id="tspan164">renouvelées par cinquième
 </tspan><tspan
          x="161.38672"
          y="1434.1698"
-         id="tspan39">tous les ans</tspan></text>
+         id="tspan165">tous les ans</tspan></text>
     <text
        xml:space="preserve"
        transform="matrix(0.2645833,0,0,0.2645833,-4.7624994,0)"
@@ -2042,15 +2234,15 @@
        y="0"><tspan
          x="134.31499"
          y="1931.1671"
-         id="tspan40">études de sciences
+         id="tspan166">études de sciences
 </tspan><tspan
          x="145.23434"
          y="1949.5005"
-         id="tspan41">économiques &amp;
+         id="tspan167">économiques &amp;
 </tspan><tspan
          x="165.04905"
          y="1967.8339"
-         id="tspan42">politiques</tspan></text>
+         id="tspan168">politiques</tspan></text>
     <path
        style="fill:#f6d5ff;stroke:#d4aa00;stroke-width:0.264583"
        d="M 26.45833,490.26491 H 72.301972"
@@ -2062,7 +2254,7 @@
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect36);display:inline;fill:#000000;stroke:none"><tspan
          x="295.41211"
          y="1831.1671"
-         id="tspan43">Jury thématique</tspan></text>
+         id="tspan169">Jury thématique</tspan></text>
     <path
        style="fill:#000000;stroke:#800080;stroke-width:0.529167;marker-end:url(#ArrowWide)"
        d="M 30.691666,503.49416 V 490.48105"
@@ -2082,7 +2274,7 @@
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect36-2);display:inline;fill:#000000;stroke:none"><tspan
          x="295.41211"
          y="1831.1671"
-         id="tspan44">Jury thématique</tspan></text>
+         id="tspan170">Jury thématique</tspan></text>
     <path
        style="fill:#000000;stroke:#800080;stroke-width:0.529168;marker-end:url(#ArrowWide-7-2)"
        d="M 59.266684,503.49417 V 464.43714"
@@ -2098,7 +2290,7 @@
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect36-2-1);display:inline;fill:#000000;stroke:none"><tspan
          x="295.41211"
          y="1831.1671"
-         id="tspan45">Jury thématique</tspan></text>
+         id="tspan171">Jury thématique</tspan></text>
     <path
        style="fill:#000000;stroke:#800080;stroke-width:0.529167;marker-end:url(#ArrowWide-7-5)"
        d="m 52.916678,503.35424 v -52.6156"
@@ -2114,7 +2306,7 @@
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect36-2-2);display:inline;fill:#000000;stroke:none"><tspan
          x="295.41211"
          y="1831.1671"
-         id="tspan46">Jury thématique</tspan></text>
+         id="tspan172">Jury thématique</tspan></text>
     <path
        style="fill:#000000;stroke:#800080;stroke-width:0.529167;marker-end:url(#ArrowWide-7-5-3)"
        d="m 65.235712,503.32508 v -52.6156"
@@ -2130,7 +2322,7 @@
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect38);display:inline;fill:#000000;stroke:none;stroke-width:1"><tspan
          x="210.73242"
          y="2178.7726"
-         id="tspan47">initiatives</tspan></text>
+         id="tspan173">initiatives</tspan></text>
     <ellipse
        style="fill:#ccffaa;stroke:#d4aa00;stroke-width:0.264583"
        id="path42-1"
@@ -2145,7 +2337,7 @@
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect38-2);display:inline;fill:#000000;stroke:none;stroke-width:1"><tspan
          x="210.73242"
          y="2178.7726"
-         id="tspan48">fusions</tspan></text>
+         id="tspan174">fusions</tspan></text>
     <ellipse
        style="fill:#ccffaa;stroke:#d4aa00;stroke-width:0.264583"
        id="path42-1-9"
@@ -2160,7 +2352,7 @@
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect38-2-6);display:inline;fill:#000000;stroke:none;stroke-width:1"><tspan
          x="210.73242"
          y="2178.7726"
-         id="tspan49">abandons</tspan></text>
+         id="tspan175">abandons</tspan></text>
     <text
        xml:space="preserve"
        transform="matrix(0.2645833,0,0,0.2645833,7.2556847,42.020981)"
@@ -2168,7 +2360,7 @@
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect39);display:inline;fill:#000000;stroke:none;stroke-width:1"><tspan
          x="88.212891"
          y="2266.9855"
-         id="tspan50">élus</tspan></text>
+         id="tspan176">élus</tspan></text>
     <text
        xml:space="preserve"
        transform="matrix(0.2645833,0,0,0.2645833,8.2015153,41.650508)"
@@ -2176,7 +2368,7 @@
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect40);display:inline;fill:#000000;stroke:none;stroke-width:1"><tspan
          x="144.92188"
          y="2315.9933"
-         id="tspan51">élites</tspan></text>
+         id="tspan177">élites</tspan></text>
     <text
        xml:space="preserve"
        transform="matrix(0.2645833,0,0,0.2645833,6.5343888,36.834365)"
@@ -2184,7 +2376,7 @@
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect41);display:inline;fill:#000000;stroke:none;stroke-width:1"><tspan
          x="238.73633"
          y="2335.5949"
-         id="tspan52">jury</tspan></text>
+         id="tspan178">jury</tspan></text>
     <text
        xml:space="preserve"
        transform="matrix(0.2645833,0,0,0.2645833,-3.097898,42.391454)"
@@ -2192,7 +2384,7 @@
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect42);display:inline;fill:#000000;stroke:none;stroke-width:1"><tspan
          x="325.54883"
          y="2280.4777"
-         id="tspan53">pétitions</tspan></text>
+         id="tspan179">pétitions</tspan></text>
     <path
        style="fill:#fff6d5;stroke:#000000;stroke-width:0.264583;marker-end:url(#ArrowWide)"
        d="m 39.321212,638.85233 12.596067,-9.44705"
@@ -2216,15 +2408,15 @@
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect41-0);display:inline;fill:#000000;stroke:none;stroke-width:1"><tspan
          x="238.73633"
          y="2335.5949"
-         id="tspan54">jury permanent
+         id="tspan180">jury permanent
 </tspan><tspan
          x="238.73633"
          y="2353.9284"
-         id="tspan55">renouvelé par 8ième
+         id="tspan181">renouvelé par 8ième
 </tspan><tspan
          x="238.73633"
          y="2372.2619"
-         id="tspan56">tous les 3 mois</tspan></text>
+         id="tspan182">tous les 3 mois</tspan></text>
     <path
        style="fill:#000000;stroke:#800080;stroke-width:0.529167;marker-end:url(#ArrowWide-75)"
        d="M 37.570835,503.66103 V 490.64792"
@@ -2272,7 +2464,7 @@
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect8);display:inline;fill:#000000;stroke:none"><tspan
          x="206.70703"
          y="2211.6769"
-         id="tspan57">validations</tspan></text>
+         id="tspan183">validations</tspan></text>
     <path
        style="fill:none;stroke:#000000;stroke-width:0.264583;marker-end:url(#ArrowWide)"
        d="M 64.467658,620.64731 64.359512,589.21318"
@@ -2292,7 +2484,7 @@
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect9);display:inline;fill:#000000;stroke:none"><tspan
          x="93.814453"
          y="2607.9367"
-         id="tspan58">organizations permanentes</tspan></text>
+         id="tspan184">organizations permanentes</tspan></text>
     <text
        xml:space="preserve"
        transform="scale(0.2645833)"
@@ -2300,7 +2492,7 @@
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect30);display:inline;fill:#000000;stroke:none"><tspan
          x="320.64844"
          y="2622.6378"
-         id="tspan59">organisations par projects/missions</tspan></text>
+         id="tspan185">organisations par projects/missions</tspan></text>
     <text
        xml:space="preserve"
        transform="matrix(0.2645833,0,0,0.2645833,0.18523629,7.224215)"
@@ -2308,7 +2500,7 @@
        style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:14.6667px;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold';writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect31);display:inline;fill:#000000;stroke:none"><tspan
          x="364.05469"
          y="2697.5499"
-         id="tspan60">jurys thématiques</tspan></text>
+         id="tspan186">jurys thématiques</tspan></text>
     <text
        xml:space="preserve"
        transform="matrix(0.2645833,0,0,0.2645833,-7.7799239,0.3704725)"
@@ -2318,11 +2510,11 @@
        y="0"><tspan
          x="363.7268"
          y="2761.9601"
-         id="tspan61">(plus simple à évaluer, quantifier,
+         id="tspan187">(plus simple à évaluer, quantifier,
 </tspan><tspan
          x="418.89559"
          y="2780.2936"
-         id="tspan62">donc préférable)</tspan></text>
+         id="tspan188">donc préférable)</tspan></text>
     <text
        xml:space="preserve"
        transform="matrix(0.2645833,0,0,0.2645833,0.18523631,6.6685062)"
@@ -2330,7 +2522,7 @@
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect55);display:inline;fill:#000000;stroke:none"><tspan
          x="340.95117"
          y="2719.2531"
-         id="tspan63">sélectionnés pour 1 ou 2 ans</tspan></text>
+         id="tspan189">sélectionnés pour 1 ou 2 ans</tspan></text>
     <text
        xml:space="preserve"
        transform="matrix(0.2645833,0,0,0.2645833,0.18523629,7.224215)"
@@ -2343,7 +2535,7 @@
        style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:14.6667px;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold';writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect57);display:inline;fill:#000000;stroke:none"><tspan
          x="176.42578"
          y="2697.5499"
-         id="tspan64">jurys permanents</tspan></text>
+         id="tspan190">jurys permanents</tspan></text>
     <text
        xml:space="preserve"
        transform="matrix(0.2645833,0,0,0.2645833,29.267333,-12.781303)"
@@ -2351,11 +2543,11 @@
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect58);display:inline;fill:#000000;stroke:none"><tspan
          x="54.607422"
          y="2748.6574"
-         id="tspan65">renouvelés par 8ième
+         id="tspan191">renouvelés par 8ième
 </tspan><tspan
          x="54.607422"
          y="2766.9909"
-         id="tspan66">tous les trimestres</tspan></text>
+         id="tspan192">tous les trimestres</tspan></text>
     <text
        xml:space="preserve"
        transform="matrix(0.2645833,0,0,0.2645833,8.1503964,-4.2604345)"
@@ -2363,7 +2555,7 @@
        style="font-style:normal;font-variant:normal;font-weight:bold;font-stretch:normal;font-size:14.6667px;font-family:sans-serif;-inkscape-font-specification:'sans-serif Bold';writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect59);display:inline;fill:#000000;stroke:none"><tspan
          x="32.904297"
          y="2787.1632"
-         id="tspan67">assemblées d'élus</tspan></text>
+         id="tspan193">assemblées d'élus</tspan></text>
     <text
        xml:space="preserve"
        transform="matrix(0.2645833,0,0,0.2645833,6.2980336,-6.2980336)"
@@ -2371,11 +2563,11 @@
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect60);display:inline;fill:#000000;stroke:none"><tspan
          x="35.005859"
          y="2812.3683"
-         id="tspan68">renouvelées par 5ième
+         id="tspan194">renouvelées par 5ième
 </tspan><tspan
          x="35.005859"
          y="2830.7018"
-         id="tspan69">tous les ans</tspan></text>
+         id="tspan195">tous les ans</tspan></text>
     <path
        style="fill:#000000;stroke:#800000;stroke-width:0.264583;marker-end:url(#ArrowWide)"
        d="m 9.4470502,744.83507 v -57.7845"
@@ -2387,11 +2579,11 @@
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect61);display:inline;fill:#800000;stroke:none"><tspan
          x="107.11523"
          y="2899.1808"
-         id="tspan70">priorité
+         id="tspan196">priorité
 </tspan><tspan
          x="107.11523"
          y="2917.5143"
-         id="tspan71">pouvoir</tspan></text>
+         id="tspan197">pouvoir</tspan></text>
     <path
        style="fill:#800000;stroke:#0000ff;stroke-width:0.264583;marker-end:url(#ArrowWide)"
        d="m 36.121076,695.74748 -6.668507,32.60158"
@@ -2411,7 +2603,7 @@
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.6667px;font-family:sans-serif;-inkscape-font-specification:sans-serif;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect64);display:inline;fill:#d45500;stroke:none"><tspan
          x="60.910156"
          y="2862.0753"
-         id="tspan72">(continuité locale)</tspan></text>
+         id="tspan198">(continuité locale)</tspan></text>
     <text
        xml:space="preserve"
        transform="matrix(0.2645833,0,0,0.2645833,-5.7423248,-46.309071)"
@@ -2419,7 +2611,7 @@
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.6667px;font-family:sans-serif;-inkscape-font-specification:sans-serif;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect65);display:inline;fill:#d45500;stroke:none"><tspan
          x="161.72461"
          y="2911.0831"
-         id="tspan73">(continuité institutionnelle)</tspan></text>
+         id="tspan199">(continuité institutionnelle)</tspan></text>
     <text
        xml:space="preserve"
        transform="matrix(0.2645833,0,0,0.2645833,0,22.225006)"
@@ -2427,11 +2619,11 @@
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.6667px;font-family:sans-serif;-inkscape-font-specification:sans-serif;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect67);display:inline;fill:#000000;stroke:none"><tspan
          x="39.205078"
          y="2946.0871"
-         id="tspan74">Tirage au sort
+         id="tspan200">Tirage au sort
 </tspan><tspan
          x="39.205078"
          y="2964.4206"
-         id="tspan75">de citoyens</tspan></text>
+         id="tspan201">de citoyens</tspan></text>
     <text
        xml:space="preserve"
        transform="matrix(0.2645833,0,0,0.2645833,35.042869,22.443217)"
@@ -2439,11 +2631,11 @@
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.6667px;font-family:sans-serif;-inkscape-font-specification:sans-serif;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect67-7);display:inline;fill:#000000;stroke:none"><tspan
          x="39.205078"
          y="2946.0871"
-         id="tspan76">Tirage au sort
+         id="tspan202">Tirage au sort
 </tspan><tspan
          x="39.205078"
          y="2964.4206"
-         id="tspan77">d'élus</tspan></text>
+         id="tspan203">d'élus</tspan></text>
     <text
        xml:space="preserve"
        transform="matrix(0.2645833,0,0,0.2645833,0.5291666,23.812507)"
@@ -2451,7 +2643,7 @@
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.6667px;font-family:sans-serif;-inkscape-font-specification:sans-serif;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect68);display:inline;fill:#000000;stroke:none"><tspan
          x="476.07227"
          y="2948.8878"
-         id="tspan78">Election</tspan></text>
+         id="tspan204">Election</tspan></text>
     <text
        xml:space="preserve"
        transform="matrix(0.2645833,0,0,0.2645833,0,22.225006)"
@@ -2459,11 +2651,11 @@
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.6667px;font-family:sans-serif;-inkscape-font-specification:sans-serif;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect69);display:inline;fill:#000000;stroke:none"><tspan
          x="301.04492"
          y="2945.3878"
-         id="tspan79">Election parmis des
+         id="tspan205">Election parmis des
 </tspan><tspan
          x="301.04492"
          y="2963.7213"
-         id="tspan80">tirés au sort</tspan></text>
+         id="tspan206">tirés au sort</tspan></text>
     <rect
        style="fill:none;stroke:#008080;stroke-width:0.264583"
        id="rect70"
@@ -2504,11 +2696,11 @@
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.6667px;font-family:sans-serif;-inkscape-font-specification:sans-serif;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect71);display:inline;fill:#000000;stroke:none"><tspan
          x="163.89844"
          y="3134.4152"
-         id="tspan81">oui, si élus
+         id="tspan207">oui, si élus
 </tspan><tspan
          x="163.89844"
          y="3152.7487"
-         id="tspan82">de proximité</tspan></text>
+         id="tspan208">de proximité</tspan></text>
     <path
        style="fill:none;stroke:#ff0000;stroke-width:0.529167;marker-end:url(#ArrowWide-0)"
        d="m 77.54497,813.00979 h 38.66018 l 3.85432,13.53179"
@@ -2521,14 +2713,14 @@
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.6667px;font-family:sans-serif;-inkscape-font-specification:sans-serif;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect72);display:inline;fill:#000000;stroke:none;stroke-width:2"><tspan
          x="239.94336"
          y="3139.1222"
-         id="tspan83">non, pas d'avantages
+         id="tspan209">non, pas d'avantages
 </tspan><tspan
          x="239.94336"
          y="3157.4557"
-         id="tspan84">long-termes pour les </tspan><tspan
+         id="tspan210">long-termes pour les </tspan><tspan
          x="239.94336"
          y="3175.7892"
-         id="tspan85">jurys</tspan></text>
+         id="tspan211">jurys</tspan></text>
     <rect
        style="fill:#ffffff;stroke:#ffffff;stroke-width:0.264583"
        id="rect10-9"
@@ -2585,7 +2777,7 @@
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect4-6-2-4-11-7);display:inline;fill:#000000;stroke:none"><tspan
          x="320.76562"
          y="494.01479"
-         id="tspan86">France</tspan></text>
+         id="tspan212">France</tspan></text>
     <path
        style="fill:none;stroke:#d4aa00;stroke-width:0.264582"
        d="M 49.847078,881.45466 H 102.76376"
@@ -2597,7 +2789,7 @@
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect6-9-98-5);display:inline;fill:#000000;stroke:none"><tspan
          x="23.875"
          y="369.6144"
-         id="tspan87">Jury</tspan></text>
+         id="tspan213">Jury</tspan></text>
     <text
        xml:space="preserve"
        transform="matrix(0.2645833,0,0,0.2645833,-9.3552958,762.17874)"
@@ -2605,7 +2797,7 @@
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect4-6-2-4-1-3);display:inline;fill:#000000;stroke:none"><tspan
          x="320.76562"
          y="494.01479"
-         id="tspan88">Régions</tspan></text>
+         id="tspan214">Régions</tspan></text>
     <path
        style="fill:none;stroke:#d45500;stroke-width:0.264583"
        d="M 99.456445,894.68383 H 115.99296"
@@ -2621,7 +2813,7 @@
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect4-4-9-2-56);display:inline;fill:#000000;stroke:none"><tspan
          x="320.76562"
          y="494.01479"
-         id="tspan89">Élus</tspan></text>
+         id="tspan215">Élus</tspan></text>
     <text
        xml:space="preserve"
        transform="matrix(0.2645833,0,0,0.2645833,45.994046,795.22366)"
@@ -2629,7 +2821,7 @@
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect6-9-9-2);display:inline;fill:#000000;stroke:none"><tspan
          x="23.875"
          y="369.6144"
-         id="tspan90">Jury</tspan></text>
+         id="tspan216">Jury</tspan></text>
     <text
        xml:space="preserve"
        transform="matrix(0.2645833,0,0,0.2645833,26.424473,814.45419)"
@@ -2637,7 +2829,7 @@
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect3-9);display:inline;fill:#000000;stroke:none"><tspan
          x="74.537109"
          y="547.2101"
-         id="tspan91">Citoyens</tspan></text>
+         id="tspan217">Citoyens</tspan></text>
     <text
        xml:space="preserve"
        transform="matrix(0.2645833,0,0,0.2645833,19.105609,815.82878)"
@@ -2645,7 +2837,7 @@
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect4-1);display:inline;fill:#000000;stroke:none"><tspan
          x="320.76562"
          y="494.01479"
-         id="tspan92">Élus</tspan></text>
+         id="tspan218">Élus</tspan></text>
     <text
        xml:space="preserve"
        transform="matrix(0.2645833,0,0,0.2645833,-12.43063,802.59961)"
@@ -2653,7 +2845,7 @@
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect4-6-27);display:inline;fill:#000000;stroke:none"><tspan
          x="320.76562"
          y="494.01479"
-         id="tspan93">Communes</tspan></text>
+         id="tspan219">Communes</tspan></text>
     <text
        xml:space="preserve"
        transform="matrix(0.2645833,0,0,0.2645833,-9.7615164,789.45002)"
@@ -2661,7 +2853,7 @@
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect4-6-2-0);display:inline;fill:#000000;stroke:none"><tspan
          x="320.76562"
          y="494.01479"
-         id="tspan94">Cantons</tspan></text>
+         id="tspan220">Cantons</tspan></text>
     <text
        xml:space="preserve"
        transform="matrix(0.2645833,0,0,0.2645833,-15.176127,775.4079)"
@@ -2669,7 +2861,7 @@
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect4-6-2-4-9);display:inline;fill:#000000;stroke:none"><tspan
          x="320.76562"
          y="494.01479"
-         id="tspan95">Départements</tspan></text>
+         id="tspan221">Départements</tspan></text>
     <text
        xml:space="preserve"
        transform="matrix(0.2645833,0,0,0.2645833,46.346535,821.81864)"
@@ -2677,7 +2869,7 @@
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect6-3);display:inline;fill:#000000;stroke:none"><tspan
          x="23.875"
          y="369.6144"
-         id="tspan96">Jury</tspan></text>
+         id="tspan222">Jury</tspan></text>
     <rect
        style="fill:#ffeeaa;stroke:#999999;stroke-width:0.264583"
        id="rect5-6-3-9-7-78"
@@ -2696,7 +2888,7 @@
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect7-6);display:inline;fill:#000000;stroke:none"><tspan
          x="201.95117"
          y="440.18276"
-         id="tspan97"> Quartiers</tspan></text>
+         id="tspan223"> Quartiers</tspan></text>
     <text
        xml:space="preserve"
        transform="matrix(0.2645833,0,0,0.2645833,18.952851,803.0018)"
@@ -2704,7 +2896,7 @@
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect4-4-0);display:inline;fill:#000000;stroke:none"><tspan
          x="320.76562"
          y="494.01479"
-         id="tspan98">Élus</tspan></text>
+         id="tspan224">Élus</tspan></text>
     <path
        style="fill:none;stroke:#d45500;stroke-width:0.264583"
        d="M 66.383538,921.14215 H 115.99296"
@@ -2732,7 +2924,7 @@
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect4-4-6-6);display:inline;fill:#000000;stroke:none"><tspan
          x="320.76562"
          y="494.01479"
-         id="tspan99">Élus</tspan></text>
+         id="tspan225">Élus</tspan></text>
     <text
        xml:space="preserve"
        transform="matrix(0.2645833,0,0,0.2645833,19.15012,776.43108)"
@@ -2740,7 +2932,7 @@
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect4-4-9-26);display:inline;fill:#000000;stroke:none"><tspan
          x="320.76562"
          y="494.01479"
-         id="tspan100">Élus</tspan></text>
+         id="tspan226">Élus</tspan></text>
     <text
        xml:space="preserve"
        transform="matrix(0.2645833,0,0,0.2645833,45.994051,808.45282)"
@@ -2748,7 +2940,7 @@
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect6-9-1);display:inline;fill:#000000;stroke:none"><tspan
          x="23.875"
          y="369.6144"
-         id="tspan101">Jury</tspan></text>
+         id="tspan227">Jury</tspan></text>
     <path
        style="fill:none;stroke:#d4aa00;stroke-width:0.264582"
        d="m 49.71479,960.82965 h 52.91668"
@@ -2767,7 +2959,7 @@
        style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.6667px;font-family:sans-serif;-inkscape-font-specification:'sans-serif Italic';writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect21);display:inline;fill:#000000;stroke:none;stroke-width:1"><tspan
          x="191.12891"
          y="3264.6359"
-         id="tspan102">Jury permanent</tspan></text>
+         id="tspan228">Jury permanent</tspan></text>
     <ellipse
        style="fill:#e3d7f4;stroke:#7137c8;stroke-width:0.264583"
        id="path2-5"
@@ -2784,11 +2976,11 @@
        y="0"><tspan
          x="198.27118"
          y="3264.6359"
-         id="tspan103">Conseil disciplinaire
+         id="tspan229">Conseil disciplinaire
 </tspan><tspan
          x="208.18584"
          y="3282.9694"
-         id="tspan104">national des élus</tspan></text>
+         id="tspan230">national des élus</tspan></text>
     <ellipse
        style="fill:#e3d7f4;stroke:#7137c8;stroke-width:0.264583"
        id="path2-5-5"
@@ -2805,11 +2997,11 @@
        y="0"><tspan
          x="192.19183"
          y="3264.6359"
-         id="tspan105">Conseil constitutionel
+         id="tspan231">Conseil constitutionel
 </tspan><tspan
          x="215.13052"
          y="3282.9694"
-         id="tspan106">départemental</tspan></text>
+         id="tspan232">départemental</tspan></text>
     <ellipse
        style="fill:#e3d7f4;stroke:#7137c8;stroke-width:0.264583"
        id="path2-5-5-6"
@@ -2826,11 +3018,11 @@
        y="0"><tspan
          x="192.19183"
          y="3264.6359"
-         id="tspan107">Conseil constitutionel
+         id="tspan233">Conseil constitutionel
 </tspan><tspan
          x="237.99591"
          y="3282.9694"
-         id="tspan108">régional</tspan></text>
+         id="tspan234">régional</tspan></text>
     <g
        id="layer1-2"
        transform="translate(-106.19375,-33.060054)">
@@ -2850,11 +3042,11 @@
          y="0"><tspan
            x="192.19183"
            y="3264.6359"
-           id="tspan109">Conseil constitutionel
+           id="tspan235">Conseil constitutionel
 </tspan><tspan
            x="238.23056"
            y="3282.9694"
-           id="tspan110">national</tspan></text>
+           id="tspan236">national</tspan></text>
     </g>
     <path
        style="fill:#000000;stroke:#000000;stroke-width:0.264583;marker-end:url(#ArrowWide)"
@@ -2908,7 +3100,7 @@
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.6667px;font-family:sans-serif;-inkscape-font-specification:sans-serif;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect21-49);display:inline;fill:#000000;stroke:none;stroke-width:1"><tspan
          x="191.12891"
          y="3264.6359"
-         id="tspan111">Jury thématique</tspan></text>
+         id="tspan237">Jury thématique</tspan></text>
     <text
        xml:space="preserve"
        transform="matrix(0.2645833,0,0,0.2645833,4.7834565,-12.977681)"
@@ -2916,22 +3108,1003 @@
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.6667px;font-family:sans-serif;-inkscape-font-specification:sans-serif;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect29);display:inline;fill:#000000;stroke:none;stroke-width:1"><tspan
          x="46.039062"
          y="3560.3742"
-         id="tspan112">rémunérations:
+         id="tspan238">rémunérations:
 </tspan><tspan
          x="46.039062"
          y="3578.7077"
-         id="tspan113">- élites
+         id="tspan239">- élites
 </tspan><tspan
          x="46.039062"
          y="3597.0412"
-         id="tspan114">- élus
+         id="tspan240">- élus
 </tspan><tspan
          x="46.039062"
          y="3615.3747"
-         id="tspan115">- tirés au sort
+         id="tspan241">- tirés au sort
 </tspan><tspan
          x="46.039062"
          y="3633.7081"
-         id="tspan116">- fonctionnaires</tspan></text>
+         id="tspan242">- fonctionnaires</tspan></text>
+    <rect
+       style="fill:#d5e5ff;stroke:none;stroke-width:0.264583"
+       id="rect2"
+       width="10.583332"
+       height="2.645833"
+       x="48.39642"
+       y="1006.7592" />
+    <rect
+       style="fill:#aaccff;stroke:none;stroke-width:0.264583"
+       id="rect2-3"
+       width="10.583332"
+       height="2.645833"
+       x="58.979752"
+       y="1006.7592" />
+    <rect
+       style="fill:#80b3ff;stroke:none;stroke-width:0.264583"
+       id="rect2-1"
+       width="10.583332"
+       height="2.645833"
+       x="69.56308"
+       y="1006.7592" />
+    <rect
+       style="fill:#5599ff;stroke:none;stroke-width:0.264583"
+       id="rect2-3-2"
+       width="10.583332"
+       height="2.645833"
+       x="80.146408"
+       y="1006.7592" />
+    <rect
+       style="fill:#2a7fff;stroke:none;stroke-width:0.264583"
+       id="rect2-6"
+       width="10.583332"
+       height="2.645833"
+       x="90.729736"
+       y="1006.7592" />
+    <rect
+       style="fill:#d5e5ff;stroke:none;stroke-width:0.264583"
+       id="rect2-8"
+       width="10.583332"
+       height="2.645833"
+       x="101.31305"
+       y="1006.7592" />
+    <rect
+       style="fill:#aaccff;stroke:none;stroke-width:0.264583"
+       id="rect2-3-7"
+       width="10.583332"
+       height="2.645833"
+       x="111.89636"
+       y="1006.7592" />
+    <rect
+       style="fill:#80b3ff;stroke:none;stroke-width:0.264583"
+       id="rect2-1-9"
+       width="10.583332"
+       height="2.645833"
+       x="122.47968"
+       y="1006.7592" />
+    <rect
+       style="fill:#5599ff;stroke:none;stroke-width:0.264583"
+       id="rect2-3-2-2"
+       width="10.583332"
+       height="2.645833"
+       x="133.06294"
+       y="1006.7592" />
+    <rect
+       style="fill:#2a7fff;stroke:none;stroke-width:0.264583"
+       id="rect2-6-0"
+       width="10.583332"
+       height="2.645833"
+       x="143.64613"
+       y="1006.7592" />
+    <text
+       xml:space="preserve"
+       transform="matrix(0.2645833,0,0,0.2645833,-21.336185,-21.682872)"
+       id="text10"
+       style="font-size:14.6667px;font-family:sans-serif;-inkscape-font-specification:sans-serif;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect22);fill:#000000;stroke:none"><tspan
+         x="86.138672"
+         y="3894.5324"
+         id="tspan243">Assemblée Quartier</tspan></text>
+    <rect
+       style="fill:#d5e5ff;stroke:none;stroke-width:0.264583"
+       id="rect2-2"
+       width="10.583332"
+       height="2.645833"
+       x="48.39642"
+       y="1014.1677" />
+    <rect
+       style="fill:#aaccff;stroke:none;stroke-width:0.264583"
+       id="rect2-3-28"
+       width="10.583332"
+       height="2.645833"
+       x="58.979748"
+       y="1014.1677" />
+    <rect
+       style="fill:#80b3ff;stroke:none;stroke-width:0.264583"
+       id="rect2-1-97"
+       width="10.583332"
+       height="2.645833"
+       x="69.56308"
+       y="1014.1677" />
+    <rect
+       style="fill:#5599ff;stroke:none;stroke-width:0.264583"
+       id="rect2-3-2-3"
+       width="10.583332"
+       height="2.645833"
+       x="80.146393"
+       y="1014.1677" />
+    <rect
+       style="fill:#2a7fff;stroke:none;stroke-width:0.264583"
+       id="rect2-6-6"
+       width="10.583332"
+       height="2.645833"
+       x="90.729736"
+       y="1014.1677" />
+    <rect
+       style="fill:#d5e5ff;stroke:none;stroke-width:0.264583"
+       id="rect2-8-1"
+       width="10.583332"
+       height="2.645833"
+       x="101.31305"
+       y="1014.1677" />
+    <rect
+       style="fill:#aaccff;stroke:none;stroke-width:0.264583"
+       id="rect2-3-7-2"
+       width="10.583332"
+       height="2.645833"
+       x="111.89636"
+       y="1014.1677" />
+    <rect
+       style="fill:#80b3ff;stroke:none;stroke-width:0.264583"
+       id="rect2-1-9-9"
+       width="10.583332"
+       height="2.645833"
+       x="122.47968"
+       y="1014.1677" />
+    <rect
+       style="fill:#5599ff;stroke:none;stroke-width:0.264583"
+       id="rect2-3-2-2-3"
+       width="10.583332"
+       height="2.645833"
+       x="133.06294"
+       y="1014.1677" />
+    <rect
+       style="fill:#2a7fff;stroke:none;stroke-width:0.264583"
+       id="rect2-6-0-1"
+       width="10.583332"
+       height="2.645833"
+       x="143.64613"
+       y="1014.1677" />
+    <text
+       xml:space="preserve"
+       transform="matrix(0.2645833,0,0,0.2645833,-21.336185,-14.274537)"
+       id="text10-9"
+       style="font-size:14.6667px;font-family:sans-serif;-inkscape-font-specification:sans-serif;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect22-7);display:inline;fill:#000000;stroke:none"><tspan
+         x="86.138672"
+         y="3894.5324"
+         id="tspan244">Assemblée Ville</tspan></text>
+    <rect
+       style="fill:#d5e5ff;stroke:none;stroke-width:0.264583"
+       id="rect2-37"
+       width="10.583332"
+       height="2.645833"
+       x="48.39642"
+       y="1030.0428" />
+    <rect
+       style="fill:#aaccff;stroke:none;stroke-width:0.264583"
+       id="rect2-3-4"
+       width="10.583332"
+       height="2.645833"
+       x="58.979752"
+       y="1030.0428" />
+    <rect
+       style="fill:#80b3ff;stroke:none;stroke-width:0.264583"
+       id="rect2-1-5"
+       width="10.583332"
+       height="2.645833"
+       x="69.56308"
+       y="1030.0428" />
+    <rect
+       style="fill:#5599ff;stroke:none;stroke-width:0.264583"
+       id="rect2-3-2-25"
+       width="10.583332"
+       height="2.645833"
+       x="80.146408"
+       y="1030.0428" />
+    <rect
+       style="fill:#2a7fff;stroke:none;stroke-width:0.264583"
+       id="rect2-6-4"
+       width="10.583332"
+       height="2.645833"
+       x="90.729736"
+       y="1030.0428" />
+    <rect
+       style="fill:#d5e5ff;stroke:none;stroke-width:0.264583"
+       id="rect2-8-7"
+       width="10.583332"
+       height="2.645833"
+       x="101.31305"
+       y="1030.0428" />
+    <rect
+       style="fill:#aaccff;stroke:none;stroke-width:0.264583"
+       id="rect2-3-7-4"
+       width="10.583332"
+       height="2.645833"
+       x="111.89636"
+       y="1030.0428" />
+    <rect
+       style="fill:#80b3ff;stroke:none;stroke-width:0.264583"
+       id="rect2-1-9-4"
+       width="10.583332"
+       height="2.645833"
+       x="122.47968"
+       y="1030.0428" />
+    <rect
+       style="fill:#5599ff;stroke:none;stroke-width:0.264583"
+       id="rect2-3-2-2-30"
+       width="10.583332"
+       height="2.645833"
+       x="133.06294"
+       y="1030.0428" />
+    <rect
+       style="fill:#2a7fff;stroke:none;stroke-width:0.264583"
+       id="rect2-6-0-7"
+       width="10.583332"
+       height="2.645833"
+       x="143.64613"
+       y="1030.0428" />
+    <text
+       xml:space="preserve"
+       transform="matrix(0.2645833,0,0,0.2645833,-21.336185,1.600624)"
+       id="text10-8"
+       style="font-size:14.6667px;font-family:sans-serif;-inkscape-font-specification:sans-serif;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect22-5);display:inline;fill:#000000;stroke:none"><tspan
+         x="86.138672"
+         y="3894.5324"
+         id="tspan245">Assemblée Département</tspan></text>
+    <rect
+       style="fill:#d5e5ff;stroke:none;stroke-width:0.264583"
+       id="rect2-4"
+       width="10.583332"
+       height="2.645833"
+       x="48.39642"
+       y="1037.9805" />
+    <rect
+       style="fill:#aaccff;stroke:none;stroke-width:0.264583"
+       id="rect2-3-9"
+       width="10.583332"
+       height="2.645833"
+       x="58.979752"
+       y="1037.9805" />
+    <rect
+       style="fill:#80b3ff;stroke:none;stroke-width:0.264583"
+       id="rect2-1-2"
+       width="10.583332"
+       height="2.645833"
+       x="69.56308"
+       y="1037.9805" />
+    <rect
+       style="fill:#5599ff;stroke:none;stroke-width:0.264583"
+       id="rect2-3-2-0"
+       width="10.583332"
+       height="2.645833"
+       x="80.146408"
+       y="1037.9805" />
+    <rect
+       style="fill:#2a7fff;stroke:none;stroke-width:0.264583"
+       id="rect2-6-68"
+       width="10.583332"
+       height="2.645833"
+       x="90.729736"
+       y="1037.9805" />
+    <rect
+       style="fill:#d5e5ff;stroke:none;stroke-width:0.264583"
+       id="rect2-8-9"
+       width="10.583332"
+       height="2.645833"
+       x="101.31305"
+       y="1037.9805" />
+    <rect
+       style="fill:#aaccff;stroke:none;stroke-width:0.264583"
+       id="rect2-3-7-26"
+       width="10.583332"
+       height="2.645833"
+       x="111.89636"
+       y="1037.9805" />
+    <rect
+       style="fill:#80b3ff;stroke:none;stroke-width:0.264583"
+       id="rect2-1-9-64"
+       width="10.583332"
+       height="2.645833"
+       x="122.47968"
+       y="1037.9805" />
+    <rect
+       style="fill:#5599ff;stroke:none;stroke-width:0.264583"
+       id="rect2-3-2-2-9"
+       width="10.583332"
+       height="2.645833"
+       x="133.06296"
+       y="1037.9805" />
+    <rect
+       style="fill:#2a7fff;stroke:none;stroke-width:0.264583"
+       id="rect2-6-0-50"
+       width="10.583332"
+       height="2.645833"
+       x="143.64613"
+       y="1037.9805" />
+    <text
+       xml:space="preserve"
+       transform="matrix(0.2645833,0,0,0.2645833,-21.336186,9.5382712)"
+       id="text10-4"
+       style="font-size:14.6667px;font-family:sans-serif;-inkscape-font-specification:sans-serif;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect22-4);display:inline;fill:#000000;stroke:none"><tspan
+         x="86.138672"
+         y="3894.5324"
+         id="tspan246">Assemblée Région</tspan></text>
+    <rect
+       style="fill:#d5e5ff;stroke:none;stroke-width:0.264583"
+       id="rect2-37-2"
+       width="10.583332"
+       height="2.645833"
+       x="48.39642"
+       y="1022.1053" />
+    <rect
+       style="fill:#aaccff;stroke:none;stroke-width:0.264583"
+       id="rect2-3-4-2"
+       width="10.583332"
+       height="2.645833"
+       x="58.979752"
+       y="1022.1053" />
+    <rect
+       style="fill:#80b3ff;stroke:none;stroke-width:0.264583"
+       id="rect2-1-5-6"
+       width="10.583332"
+       height="2.645833"
+       x="69.56308"
+       y="1022.1053" />
+    <rect
+       style="fill:#5599ff;stroke:none;stroke-width:0.264583"
+       id="rect2-3-2-25-1"
+       width="10.583332"
+       height="2.645833"
+       x="80.146408"
+       y="1022.1053" />
+    <rect
+       style="fill:#2a7fff;stroke:none;stroke-width:0.264583"
+       id="rect2-6-4-0"
+       width="10.583332"
+       height="2.645833"
+       x="90.729736"
+       y="1022.1053" />
+    <rect
+       style="fill:#d5e5ff;stroke:none;stroke-width:0.264583"
+       id="rect2-8-7-6"
+       width="10.583332"
+       height="2.645833"
+       x="101.31305"
+       y="1022.1053" />
+    <rect
+       style="fill:#aaccff;stroke:none;stroke-width:0.264583"
+       id="rect2-3-7-4-1"
+       width="10.583332"
+       height="2.645833"
+       x="111.89636"
+       y="1022.1053" />
+    <rect
+       style="fill:#80b3ff;stroke:none;stroke-width:0.264583"
+       id="rect2-1-9-4-5"
+       width="10.583332"
+       height="2.645833"
+       x="122.47968"
+       y="1022.1053" />
+    <rect
+       style="fill:#5599ff;stroke:none;stroke-width:0.264583"
+       id="rect2-3-2-2-30-9"
+       width="10.583332"
+       height="2.645833"
+       x="133.06294"
+       y="1022.1053" />
+    <rect
+       style="fill:#2a7fff;stroke:none;stroke-width:0.264583"
+       id="rect2-6-0-7-4"
+       width="10.583332"
+       height="2.645833"
+       x="143.64613"
+       y="1022.1053" />
+    <text
+       xml:space="preserve"
+       transform="matrix(0.2645833,0,0,0.2645833,-21.336183,-6.3369408)"
+       id="text10-8-9"
+       style="font-size:14.6667px;font-family:sans-serif;-inkscape-font-specification:sans-serif;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect22-5-7);display:inline;fill:#000000;stroke:none"><tspan
+         x="86.138672"
+         y="3894.5324"
+         id="tspan247">Assemblée Canton</tspan></text>
+    <rect
+       style="fill:#ccffaa;stroke:none;stroke-width:0.264583"
+       id="rect117"
+       width="21.166664"
+       height="2.645833"
+       x="48.39642"
+       y="1055.3207" />
+    <rect
+       style="fill:#ffffff;stroke:none;stroke-width:0.264583"
+       id="rect118"
+       width="2.645833"
+       height="2.645833"
+       x="48.39642"
+       y="1057.9666" />
+    <rect
+       style="fill:#c6e9af;stroke:none;stroke-width:0.264583"
+       id="rect117-1"
+       width="21.166664"
+       height="2.645833"
+       x="51.042252"
+       y="1057.9666" />
+    <rect
+       style="fill:#ffffff;stroke:none;stroke-width:0.264583"
+       id="rect118-7"
+       width="2.645833"
+       height="2.645833"
+       x="51.042252"
+       y="1060.6124" />
+    <rect
+       style="fill:#99ff55;stroke:none;stroke-width:0.264583"
+       id="rect117-8"
+       width="21.166664"
+       height="2.645833"
+       x="69.56308"
+       y="1055.3207" />
+    <rect
+       style="fill:#8dd35f;stroke:none;stroke-width:0.264583"
+       id="rect117-1-9"
+       width="21.166664"
+       height="2.645833"
+       x="72.208916"
+       y="1057.9666" />
+    <rect
+       style="fill:#ccffaa;stroke:none;stroke-width:0.264583"
+       id="rect117-0"
+       width="21.166664"
+       height="2.645833"
+       x="53.688084"
+       y="1060.6124" />
+    <rect
+       style="fill:#99ff55;stroke:none;stroke-width:0.264583"
+       id="rect117-8-9"
+       width="21.166664"
+       height="2.645833"
+       x="74.854744"
+       y="1060.6124" />
+    <rect
+       style="fill:#ffffff;stroke:none;stroke-width:0.264583"
+       id="rect118-6"
+       width="2.645833"
+       height="2.645833"
+       x="53.688084"
+       y="1063.2583" />
+    <rect
+       style="fill:#c6e9af;stroke:none;stroke-width:0.264583"
+       id="rect117-1-1"
+       width="21.166664"
+       height="2.645833"
+       x="56.333912"
+       y="1063.2583" />
+    <rect
+       style="fill:#8dd35f;stroke:none;stroke-width:0.264583"
+       id="rect117-1-9-1"
+       width="21.166664"
+       height="2.645833"
+       x="77.50058"
+       y="1063.2583" />
+    <rect
+       style="fill:#ffffff;stroke:none;stroke-width:0.264583"
+       id="rect118-7-8"
+       width="2.645833"
+       height="2.645833"
+       x="56.333916"
+       y="1065.9042" />
+    <rect
+       style="fill:#ccffaa;stroke:none;stroke-width:0.264583"
+       id="rect117-0-1"
+       width="21.166664"
+       height="2.645833"
+       x="58.979752"
+       y="1065.9042" />
+    <rect
+       style="fill:#99ff55;stroke:none;stroke-width:0.264583"
+       id="rect117-8-9-0"
+       width="21.166664"
+       height="2.645833"
+       x="80.146408"
+       y="1065.9042" />
+    <rect
+       style="fill:#ffffff;stroke:none;stroke-width:0.264583"
+       id="rect118-6-4"
+       width="2.645833"
+       height="2.645833"
+       x="58.979752"
+       y="1068.55" />
+    <rect
+       style="fill:#c6e9af;stroke:none;stroke-width:0.264583"
+       id="rect117-1-1-4"
+       width="21.166664"
+       height="2.645833"
+       x="61.62558"
+       y="1068.55" />
+    <rect
+       style="fill:#8dd35f;stroke:none;stroke-width:0.264583"
+       id="rect117-1-9-1-7"
+       width="21.166664"
+       height="2.645833"
+       x="82.792244"
+       y="1068.55" />
+    <rect
+       style="fill:#ffffff;stroke:none;stroke-width:0.264583"
+       id="rect118-7-8-5"
+       width="2.645833"
+       height="2.645833"
+       x="61.625584"
+       y="1071.1959" />
+    <rect
+       style="fill:#ccffaa;stroke:none;stroke-width:0.264583"
+       id="rect117-0-1-9"
+       width="21.166664"
+       height="2.645833"
+       x="64.271423"
+       y="1071.1959" />
+    <rect
+       style="fill:#99ff55;stroke:none;stroke-width:0.264583"
+       id="rect117-8-9-0-6"
+       width="21.166664"
+       height="2.645833"
+       x="85.43808"
+       y="1071.1959" />
+    <rect
+       style="fill:#ffffff;stroke:none;stroke-width:0.264583"
+       id="rect118-6-4-2"
+       width="2.645833"
+       height="2.645833"
+       x="64.271423"
+       y="1073.8418" />
+    <rect
+       style="fill:#c6e9af;stroke:none;stroke-width:0.264583"
+       id="rect117-1-1-4-1"
+       width="21.166664"
+       height="2.645833"
+       x="66.917252"
+       y="1073.8418" />
+    <rect
+       style="fill:#8dd35f;stroke:none;stroke-width:0.264583"
+       id="rect117-1-9-1-7-7"
+       width="21.166664"
+       height="2.645833"
+       x="88.083916"
+       y="1073.8418" />
+    <rect
+       style="fill:#ccffaa;stroke:none;stroke-width:0.264583"
+       id="rect117-18"
+       width="21.166664"
+       height="2.645833"
+       x="90.729744"
+       y="1055.3207" />
+    <rect
+       style="fill:#c6e9af;stroke:none;stroke-width:0.264583"
+       id="rect117-1-97"
+       width="21.166664"
+       height="2.645833"
+       x="93.375572"
+       y="1057.9666" />
+    <rect
+       style="fill:#99ff55;stroke:none;stroke-width:0.264583"
+       id="rect117-8-3"
+       width="21.166664"
+       height="2.645833"
+       x="111.89639"
+       y="1055.3207" />
+    <rect
+       style="fill:#8dd35f;stroke:none;stroke-width:0.264583"
+       id="rect117-1-9-8"
+       width="21.166664"
+       height="2.645833"
+       x="114.54224"
+       y="1057.9666" />
+    <rect
+       style="fill:#ccffaa;stroke:none;stroke-width:0.264583"
+       id="rect117-0-8"
+       width="21.166664"
+       height="2.645833"
+       x="96.021408"
+       y="1060.6124" />
+    <rect
+       style="fill:#99ff55;stroke:none;stroke-width:0.264583"
+       id="rect117-8-9-3"
+       width="21.166664"
+       height="2.645833"
+       x="117.18806"
+       y="1060.6124" />
+    <rect
+       style="fill:#c6e9af;stroke:none;stroke-width:0.264583"
+       id="rect117-1-1-8"
+       width="21.166664"
+       height="2.645833"
+       x="98.667236"
+       y="1063.2583" />
+    <rect
+       style="fill:#8dd35f;stroke:none;stroke-width:0.264583"
+       id="rect117-1-9-1-9"
+       width="21.166664"
+       height="2.645833"
+       x="119.83389"
+       y="1063.2583" />
+    <rect
+       style="fill:#ccffaa;stroke:none;stroke-width:0.264583"
+       id="rect117-0-1-4"
+       width="21.166664"
+       height="2.645833"
+       x="101.31306"
+       y="1065.9042" />
+    <rect
+       style="fill:#99ff55;stroke:none;stroke-width:0.264583"
+       id="rect117-8-9-0-3"
+       width="21.166664"
+       height="2.645833"
+       x="122.47974"
+       y="1065.9042" />
+    <rect
+       style="fill:#c6e9af;stroke:none;stroke-width:0.264583"
+       id="rect117-1-1-4-3"
+       width="21.166664"
+       height="2.645833"
+       x="103.95889"
+       y="1068.55" />
+    <rect
+       style="fill:#8dd35f;stroke:none;stroke-width:0.264583"
+       id="rect117-1-9-1-7-8"
+       width="21.166664"
+       height="2.645833"
+       x="125.12556"
+       y="1068.55" />
+    <rect
+       style="fill:#ccffaa;stroke:none;stroke-width:0.264583"
+       id="rect117-0-1-9-0"
+       width="21.166664"
+       height="2.645833"
+       x="106.60474"
+       y="1071.1959" />
+    <rect
+       style="fill:#99ff55;stroke:none;stroke-width:0.264583"
+       id="rect117-8-9-0-6-4"
+       width="21.166664"
+       height="2.645833"
+       x="127.77142"
+       y="1071.1959" />
+    <rect
+       style="fill:#c6e9af;stroke:none;stroke-width:0.264583"
+       id="rect117-1-1-4-1-8"
+       width="21.166664"
+       height="2.645833"
+       x="109.25056"
+       y="1073.8418" />
+    <rect
+       style="fill:#8dd35f;stroke:none;stroke-width:0.264583"
+       id="rect117-1-9-1-7-7-8"
+       width="21.166664"
+       height="2.645833"
+       x="130.41725"
+       y="1073.8418" />
+    <rect
+       style="fill:#ccffaa;stroke:none;stroke-width:0.264583"
+       id="rect117-4"
+       width="21.166664"
+       height="2.645833"
+       x="133.06308"
+       y="1055.3207" />
+    <rect
+       style="fill:#c6e9af;stroke:none;stroke-width:0.264583"
+       id="rect117-1-0"
+       width="21.166664"
+       height="2.645833"
+       x="135.70891"
+       y="1057.9666" />
+    <rect
+       style="fill:#cccccc;stroke:none;stroke-width:0.264582"
+       id="rect2-4-0"
+       width="10.583332"
+       height="5.0035062"
+       x="48.39642"
+       y="1045.1277" />
+    <rect
+       style="fill:#e6e6e6;stroke:none;stroke-width:0.264582"
+       id="rect2-3-9-5"
+       width="10.583332"
+       height="5.0035062"
+       x="58.979752"
+       y="1045.1277" />
+    <rect
+       style="fill:#cccccc;stroke:none;stroke-width:0.264582"
+       id="rect2-1-2-1"
+       width="10.583332"
+       height="5.0035062"
+       x="69.56308"
+       y="1045.1277" />
+    <rect
+       style="fill:#e6e6e6;stroke:none;stroke-width:0.264582"
+       id="rect2-3-2-0-1"
+       width="10.583332"
+       height="5.0035062"
+       x="80.146408"
+       y="1045.1277" />
+    <rect
+       style="fill:#cccccc;stroke:none;stroke-width:0.264582"
+       id="rect2-6-68-0"
+       width="10.583332"
+       height="5.0035062"
+       x="90.729736"
+       y="1045.1277" />
+    <rect
+       style="fill:#e6e6e6;stroke:none;stroke-width:0.264582"
+       id="rect2-8-9-8"
+       width="10.583332"
+       height="5.0035062"
+       x="101.31305"
+       y="1045.1277" />
+    <rect
+       style="fill:#cccccc;stroke:none;stroke-width:0.264582"
+       id="rect2-3-7-26-5"
+       width="10.583332"
+       height="5.0035062"
+       x="111.89636"
+       y="1045.1277" />
+    <rect
+       style="fill:#e6e6e6;stroke:none;stroke-width:0.264582"
+       id="rect2-1-9-64-0"
+       width="10.583332"
+       height="5.0035062"
+       x="122.47968"
+       y="1045.1277" />
+    <rect
+       style="fill:#cccccc;stroke:none;stroke-width:0.264582"
+       id="rect2-3-2-2-9-6"
+       width="10.583332"
+       height="5.0035062"
+       x="133.06296"
+       y="1045.1277" />
+    <rect
+       style="fill:#e6e6e6;stroke:none;stroke-width:0.264582"
+       id="rect2-6-0-50-4"
+       width="10.583332"
+       height="5.0035062"
+       x="143.64615"
+       y="1045.1277" />
+    <text
+       xml:space="preserve"
+       transform="matrix(0.2645833,0,0,0.2645833,18.762546,-53.453462)"
+       id="text118"
+       style="font-size:14.6667px;font-family:sans-serif;-inkscape-font-specification:sans-serif;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect119);fill:#000000;stroke:none"><tspan
+         x="125.24805"
+         y="4166.8097"
+         id="tspan248">Y1</tspan></text>
+    <text
+       xml:space="preserve"
+       transform="matrix(0.2645833,0,0,0.2645833,7.4177494,-53.041318)"
+       id="text119"
+       style="font-size:14.6667px;font-family:sans-serif;-inkscape-font-specification:sans-serif;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect120);fill:#000000;stroke:none"><tspan
+         x="206.91602"
+         y="4165.3253"
+         id="tspan249">Y2</tspan></text>
+    <text
+       xml:space="preserve"
+       transform="matrix(0.2645833,0,0,0.2645833,3.4680014,-57.906937)"
+       id="text120"
+       style="font-size:14.6667px;font-family:sans-serif;-inkscape-font-specification:sans-serif;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect121);fill:#000000;stroke:none"><tspan
+         x="261.88086"
+         y="4183.6417"
+         id="tspan250">Y3</tspan></text>
+    <text
+       xml:space="preserve"
+       transform="matrix(0.2645833,0,0,0.2645833,-6.7844902,-56.976235)"
+       id="text121"
+       style="font-size:14.6667px;font-family:sans-serif;-inkscape-font-specification:sans-serif;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect122);fill:#000000;stroke:none"><tspan
+         x="340.59375"
+         y="4180.1535"
+         id="tspan251">Y4</tspan></text>
+    <text
+       xml:space="preserve"
+       transform="matrix(0.2645833,0,0,0.2645833,-16.385056,-73.644242)"
+       id="text122"
+       style="font-size:14.6667px;font-family:sans-serif;-inkscape-font-specification:sans-serif;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect123);fill:#000000;stroke:none"><tspan
+         x="416.91602"
+         y="4243.048"
+         id="tspan252">Y5</tspan></text>
+    <text
+       xml:space="preserve"
+       transform="matrix(0.2645833,0,0,0.2645833,71.234866,-53.453462)"
+       id="text118-1"
+       style="font-size:14.6667px;font-family:sans-serif;-inkscape-font-specification:sans-serif;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect119-8);display:inline;fill:#000000;stroke:none"><tspan
+         x="125.24805"
+         y="4166.8097"
+         id="tspan253">Y6</tspan></text>
+    <text
+       xml:space="preserve"
+       transform="matrix(0.2645833,0,0,0.2645833,81.952059,-53.453462)"
+       id="text118-9"
+       style="font-size:14.6667px;font-family:sans-serif;-inkscape-font-specification:sans-serif;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect119-4);display:inline;fill:#000000;stroke:none"><tspan
+         x="125.24805"
+         y="4166.8097"
+         id="tspan254">Y7</tspan></text>
+    <text
+       xml:space="preserve"
+       transform="matrix(0.2645833,0,0,0.2645833,92.535364,-53.453462)"
+       id="text118-0"
+       style="font-size:14.6667px;font-family:sans-serif;-inkscape-font-specification:sans-serif;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect119-3);display:inline;fill:#000000;stroke:none"><tspan
+         x="125.24805"
+         y="4166.8097"
+         id="tspan255">Y8</tspan></text>
+    <text
+       xml:space="preserve"
+       transform="matrix(0.2645833,0,0,0.2645833,102.88977,-53.453462)"
+       id="text118-6"
+       style="font-size:14.6667px;font-family:sans-serif;-inkscape-font-specification:sans-serif;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect119-40);display:inline;fill:#000000;stroke:none"><tspan
+         x="125.24805"
+         y="4166.8097"
+         id="tspan256">Y9</tspan></text>
+    <text
+       xml:space="preserve"
+       transform="matrix(0.2645833,0,0,0.2645833,112.57644,-53.451523)"
+       id="text118-8"
+       style="font-size:14.6667px;font-family:sans-serif;-inkscape-font-specification:sans-serif;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect119-5);display:inline;fill:#000000;stroke:none"><tspan
+         x="125.24805"
+         y="4166.8097"
+         id="tspan257">Y10</tspan></text>
+    <path
+       style="fill:#000000;stroke:#000000;stroke-width:0.529167;marker-end:url(#ArrowWide)"
+       d="M 48.39642,1050.1312 H 156.79424"
+       id="path123" />
+    <text
+       xml:space="preserve"
+       transform="matrix(0.2645833,0,0,0.2645833,0,1.5874998)"
+       id="text124"
+       style="font-size:14.6667px;font-family:sans-serif;-inkscape-font-specification:sans-serif;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect124);fill:#000000;stroke:none;stroke-width:1"><tspan
+         x="17.822266"
+         y="4028.1964"
+         id="tspan258">Jury permanent</tspan></text>
+    <rect
+       style="fill:#ffeeaa;stroke:none;stroke-width:0.264582"
+       id="rect117-1-4"
+       width="42.333321"
+       height="5.291666"
+       x="51.042252"
+       y="1091.8337" />
+    <rect
+       style="fill:#cdde87;stroke:none;stroke-width:0.264582"
+       id="rect117-0-9"
+       width="42.333313"
+       height="5.291666"
+       x="53.688084"
+       y="1097.1255" />
+    <rect
+       style="fill:#ffe680;stroke:none;stroke-width:0.264582"
+       id="rect117-1-97-0"
+       width="42.333321"
+       height="5.291666"
+       x="93.375565"
+       y="1091.8337" />
+    <rect
+       style="fill:#ccffaa;stroke:none;stroke-width:0.264582"
+       id="rect117-0-8-9"
+       width="42.333298"
+       height="5.291666"
+       x="96.021408"
+       y="1097.1255" />
+    <rect
+       style="fill:#ffe6d5;stroke:none;stroke-width:0.264582"
+       id="rect117-7"
+       width="42.333332"
+       height="5.291666"
+       x="48.39642"
+       y="1086.5421" />
+    <rect
+       style="fill:#ffccaa;stroke:none;stroke-width:0.264582"
+       id="rect117-18-4"
+       width="42.333305"
+       height="5.291666"
+       x="90.729744"
+       y="1086.5421" />
+    <rect
+       style="fill:#ffaaaa;stroke:none;stroke-width:0.264582"
+       id="rect117-7-4"
+       width="42.333332"
+       height="5.291666"
+       x="48.39642"
+       y="1081.2505" />
+    <rect
+       style="fill:#ffd5d5;stroke:none;stroke-width:0.264582"
+       id="rect117-18-4-2"
+       width="42.333305"
+       height="5.291666"
+       x="90.729736"
+       y="1081.2505" />
+    <text
+       xml:space="preserve"
+       transform="matrix(0.2645833,0,0,0.2645833,-15.499683,-42.185013)"
+       id="text125"
+       style="font-size:14.6667px;font-family:sans-serif;-inkscape-font-specification:sans-serif;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect125);fill:#000000;stroke:none;stroke-width:1"><tspan
+         x="274.79102"
+         y="4260.5363"
+         id="tspan259">thématique A</tspan></text>
+    <text
+       xml:space="preserve"
+       transform="matrix(0.2645833,0,0,0.2645833,-15.499683,-37.058006)"
+       id="text125-8"
+       style="font-size:14.6667px;font-family:sans-serif;-inkscape-font-specification:sans-serif;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect125-4);display:inline;fill:#000000;stroke:none;stroke-width:1"><tspan
+         x="274.79102"
+         y="4260.5363"
+         id="tspan260">thématique B</tspan></text>
+    <text
+       xml:space="preserve"
+       transform="matrix(0.2645833,0,0,0.2645833,-3.8899619,-32.235088)"
+       id="text126"
+       style="font-size:14.6667px;font-family:sans-serif;-inkscape-font-specification:sans-serif;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect126);fill:#000000;stroke:none;stroke-width:1"><tspan
+         x="285.64258"
+         y="4263.6867"
+         id="tspan261">C</tspan></text>
+    <text
+       xml:space="preserve"
+       transform="matrix(0.2645833,0,0,0.2645833,-1.1615091,-26.943401)"
+       id="text126-7"
+       style="font-size:14.6667px;font-family:sans-serif;-inkscape-font-specification:sans-serif;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect126-8);display:inline;fill:#000000;stroke:none;stroke-width:1"><tspan
+         x="285.64258"
+         y="4263.6867"
+         id="tspan262">D</tspan></text>
+    <text
+       xml:space="preserve"
+       transform="matrix(0.2645833,0,0,0.2645833,35.169545,-42.818401)"
+       id="text126-9"
+       style="font-size:14.6667px;font-family:sans-serif;-inkscape-font-specification:sans-serif;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect126-6);display:inline;fill:#000000;stroke:none;stroke-width:1"><tspan
+         x="285.64258"
+         y="4263.6867"
+         id="tspan263">E</tspan></text>
+    <text
+       xml:space="preserve"
+       transform="matrix(0.2645833,0,0,0.2645833,35.169553,-37.526775)"
+       id="text126-9-5"
+       style="font-size:14.6667px;font-family:sans-serif;-inkscape-font-specification:sans-serif;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect126-6-7);display:inline;fill:#000000;stroke:none;stroke-width:1"><tspan
+         x="285.64258"
+         y="4263.6867"
+         id="tspan264">F</tspan></text>
+    <text
+       xml:space="preserve"
+       transform="matrix(0.2645833,0,0,0.2645833,2.0325208,-33.902169)"
+       id="text127"
+       style="font-size:14.6667px;font-family:sans-serif;-inkscape-font-specification:sans-serif;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect127);fill:#000000;stroke:none;stroke-width:1"><tspan
+         x="419.99023"
+         y="4269.9874"
+         id="tspan265">G</tspan></text>
+    <text
+       xml:space="preserve"
+       transform="matrix(0.2645833,0,0,0.2645833,4.6298465,-23.794239)"
+       id="text128"
+       style="font-size:14.6667px;font-family:sans-serif;-inkscape-font-specification:sans-serif;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect128);fill:#000000;stroke:none;stroke-width:1"><tspan
+         x="419.99023"
+         y="4251.7843"
+         id="tspan266">H</tspan></text>
+    <text
+       xml:space="preserve"
+       transform="matrix(0.2645833,0,0,0.2645833,-14.077957,-41.114503)"
+       id="text129"
+       style="font-size:14.6667px;font-family:sans-serif;-inkscape-font-specification:sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect129);fill:#000000;stroke:none;stroke-width:1"
+       x="78.911743"
+       y="0"><tspan
+         x="75.294087"
+         y="4278.3878"
+         id="tspan267">Jurys thématiques
+</tspan><tspan
+         x="112.6355"
+         y="4296.7213"
+         id="tspan268">Canton</tspan></text>
+    <text
+       xml:space="preserve"
+       transform="matrix(0.2645833,0,0,0.2645833,-4.2333328,-14.816668)"
+       id="text130"
+       style="font-size:14.6667px;font-family:sans-serif;-inkscape-font-specification:sans-serif;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect130);fill:#000000;stroke:none;stroke-width:1"><tspan
+         x="37.806641"
+         y="4253.1847"
+         id="tspan269">+ Jurys thématiques Département, Région, Nation</tspan></text>
   </g>
 </svg>

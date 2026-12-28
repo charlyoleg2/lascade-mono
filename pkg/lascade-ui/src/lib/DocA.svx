@@ -50,9 +50,23 @@ Les travaux législatifs et les grands projects sont menés par le binôme *éli
 
 ![parcours_elus.svg](./svg/parcours_elus.svg)
 
+### Diplomatie
+
+ToDo
+
 ### Institutions organiques
 
 ![jury_permanent.svg](./svg/jury_permanent.svg)
+
+### Calendrier
+
+![calendrier.svg](./svg/calendrier.svg)
+
+- 5 éléctions une fois par an
+    - assemblées Quartier, Ville, Canton, Département, Région
+- tirage au sort quatre fois par an
+    - renouvellement des jurys permanents
+    - nomination des nouveaux jurys thématiques
 
 ### Autres organisations
 
