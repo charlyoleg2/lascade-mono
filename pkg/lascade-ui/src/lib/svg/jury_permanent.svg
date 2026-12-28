@@ -23,9 +23,9 @@
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#d1d1d1"
      inkscape:document-units="px"
-     inkscape:zoom="1.4283557"
-     inkscape:cx="329.04969"
-     inkscape:cy="2632.0475"
+     inkscape:zoom="1.01"
+     inkscape:cx="206.93069"
+     inkscape:cy="3427.2277"
      inkscape:window-width="1853"
      inkscape:window-height="1131"
      inkscape:window-x="0"
@@ -201,6 +201,12 @@
        width="152.62305"
        height="25.903912"
        id="rect21-49" />
+    <rect
+       x="191.12886"
+       y="3251.291"
+       width="155.96828"
+       height="100.40761"
+       id="rect21-4-7" />
   </defs>
   <g
      inkscape:label="Layer 1"
@@ -213,7 +219,39 @@
        width="152.98679"
        height="111.07259"
        x="0.785891"
-       y="854.52545" />
+       y="854.52545"
+       inkscape:export-filename="jury_permanent.svg"
+       inkscape:export-xdpi="96"
+       inkscape:export-ydpi="96" />
+    <ellipse
+       style="fill:#e3d7f4;stroke:#7137c8;stroke-width:0.264583"
+       id="path2-5-56"
+       cx="135.8483"
+       cy="892.04755"
+       rx="13.685478"
+       ry="10.478216" />
+    <text
+       xml:space="preserve"
+       transform="matrix(0.2645833,0,0,0.2645833,64.302313,22.398491)"
+       id="text9-6-2"
+       style="font-size:14.6667px;font-family:sans-serif;-inkscape-font-specification:sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect21-4-7);display:inline;fill:#000000;stroke:none;stroke-width:1"
+       x="75.261368"
+       y="0"><tspan
+         x="244.07724"
+         y="3264.6359"
+         id="tspan3">Conseil
+</tspan><tspan
+         x="227.93655"
+         y="3282.9694"
+         id="tspan4">disciplinaire
+</tspan><tspan
+         x="238.81189"
+         y="3301.3029"
+         id="tspan5">régional 
+</tspan><tspan
+         x="240.97523"
+         y="3319.6364"
+         id="tspan6">des élus</tspan></text>
     <rect
        style="fill:#ffffff;stroke:#ffffff;stroke-width:0.264583"
        id="rect10-9"
@@ -270,7 +308,7 @@
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect4-6-2-4-11-7);display:inline;fill:#000000;stroke:none"><tspan
          x="320.76562"
          y="494.01479"
-         id="tspan17">France</tspan></text>
+         id="tspan7">France</tspan></text>
     <path
        style="fill:none;stroke:#d4aa00;stroke-width:0.264582"
        d="M 49.847078,881.45466 H 102.76376"
@@ -282,7 +320,7 @@
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect6-9-98-5);display:inline;fill:#000000;stroke:none"><tspan
          x="23.875"
          y="369.6144"
-         id="tspan18">Jury</tspan></text>
+         id="tspan8">Jury</tspan></text>
     <text
        xml:space="preserve"
        transform="matrix(0.2645833,0,0,0.2645833,-9.3552958,762.17874)"
@@ -290,7 +328,7 @@
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect4-6-2-4-1-3);display:inline;fill:#000000;stroke:none"><tspan
          x="320.76562"
          y="494.01479"
-         id="tspan19">Régions</tspan></text>
+         id="tspan9">Régions</tspan></text>
     <path
        style="fill:none;stroke:#d45500;stroke-width:0.264583"
        d="M 99.456445,894.68383 H 115.99296"
@@ -306,7 +344,7 @@
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect4-4-9-2-56);display:inline;fill:#000000;stroke:none"><tspan
          x="320.76562"
          y="494.01479"
-         id="tspan20">Élus</tspan></text>
+         id="tspan10">Élus</tspan></text>
     <text
        xml:space="preserve"
        transform="matrix(0.2645833,0,0,0.2645833,45.994046,795.22366)"
@@ -314,7 +352,7 @@
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect6-9-9-2);display:inline;fill:#000000;stroke:none"><tspan
          x="23.875"
          y="369.6144"
-         id="tspan22">Jury</tspan></text>
+         id="tspan11">Jury</tspan></text>
     <text
        xml:space="preserve"
        transform="matrix(0.2645833,0,0,0.2645833,26.424473,814.45419)"
@@ -322,7 +360,7 @@
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect3-9);display:inline;fill:#000000;stroke:none"><tspan
          x="74.537109"
          y="547.2101"
-         id="tspan23">Citoyens</tspan></text>
+         id="tspan12">Citoyens</tspan></text>
     <text
        xml:space="preserve"
        transform="matrix(0.2645833,0,0,0.2645833,19.105609,815.82878)"
@@ -330,7 +368,7 @@
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect4-1);display:inline;fill:#000000;stroke:none"><tspan
          x="320.76562"
          y="494.01479"
-         id="tspan24">Élus</tspan></text>
+         id="tspan13">Élus</tspan></text>
     <text
        xml:space="preserve"
        transform="matrix(0.2645833,0,0,0.2645833,-12.43063,802.59961)"
@@ -338,7 +376,7 @@
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect4-6-27);display:inline;fill:#000000;stroke:none"><tspan
          x="320.76562"
          y="494.01479"
-         id="tspan25">Communes</tspan></text>
+         id="tspan14">Communes</tspan></text>
     <text
        xml:space="preserve"
        transform="matrix(0.2645833,0,0,0.2645833,-9.7615164,789.45002)"
@@ -346,7 +384,7 @@
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect4-6-2-0);display:inline;fill:#000000;stroke:none"><tspan
          x="320.76562"
          y="494.01479"
-         id="tspan26">Cantons</tspan></text>
+         id="tspan15">Cantons</tspan></text>
     <text
        xml:space="preserve"
        transform="matrix(0.2645833,0,0,0.2645833,-15.176127,775.4079)"
@@ -354,7 +392,7 @@
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect4-6-2-4-9);display:inline;fill:#000000;stroke:none"><tspan
          x="320.76562"
          y="494.01479"
-         id="tspan27">Départements</tspan></text>
+         id="tspan16">Départements</tspan></text>
     <text
        xml:space="preserve"
        transform="matrix(0.2645833,0,0,0.2645833,46.346535,821.81864)"
@@ -362,7 +400,7 @@
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect6-3);display:inline;fill:#000000;stroke:none"><tspan
          x="23.875"
          y="369.6144"
-         id="tspan28">Jury</tspan></text>
+         id="tspan17">Jury</tspan></text>
     <rect
        style="fill:#ffeeaa;stroke:#999999;stroke-width:0.264583"
        id="rect5-6-3-9-7-78"
@@ -381,7 +419,7 @@
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect7-6);display:inline;fill:#000000;stroke:none"><tspan
          x="201.95117"
          y="440.18276"
-         id="tspan30"> Quartiers</tspan></text>
+         id="tspan18"> Quartiers</tspan></text>
     <text
        xml:space="preserve"
        transform="matrix(0.2645833,0,0,0.2645833,18.952851,803.0018)"
@@ -389,7 +427,7 @@
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect4-4-0);display:inline;fill:#000000;stroke:none"><tspan
          x="320.76562"
          y="494.01479"
-         id="tspan31">Élus</tspan></text>
+         id="tspan19">Élus</tspan></text>
     <path
        style="fill:none;stroke:#d45500;stroke-width:0.264583"
        d="M 66.383538,921.14215 H 115.99296"
@@ -417,7 +455,7 @@
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect4-4-6-6);display:inline;fill:#000000;stroke:none"><tspan
          x="320.76562"
          y="494.01479"
-         id="tspan32">Élus</tspan></text>
+         id="tspan20">Élus</tspan></text>
     <text
        xml:space="preserve"
        transform="matrix(0.2645833,0,0,0.2645833,19.15012,776.43108)"
@@ -425,7 +463,7 @@
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect4-4-9-26);display:inline;fill:#000000;stroke:none"><tspan
          x="320.76562"
          y="494.01479"
-         id="tspan33">Élus</tspan></text>
+         id="tspan21">Élus</tspan></text>
     <text
        xml:space="preserve"
        transform="matrix(0.2645833,0,0,0.2645833,45.994051,808.45282)"
@@ -433,7 +471,7 @@
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect6-9-1);display:inline;fill:#000000;stroke:none"><tspan
          x="23.875"
          y="369.6144"
-         id="tspan34">Jury</tspan></text>
+         id="tspan22">Jury</tspan></text>
     <path
        style="fill:none;stroke:#d4aa00;stroke-width:0.264582"
        d="m 49.71479,960.82965 h 52.91668"
@@ -452,28 +490,28 @@
        style="font-style:italic;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.6667px;font-family:sans-serif;-inkscape-font-specification:'sans-serif Italic';writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect21);fill:#000000;stroke:none;stroke-width:1"><tspan
          x="191.12891"
          y="3264.6359"
-         id="tspan35">Jury permanent</tspan></text>
+         id="tspan23">Jury permanent</tspan></text>
     <ellipse
        style="fill:#e3d7f4;stroke:#7137c8;stroke-width:0.264583"
        id="path2-5"
        cx="128.92024"
-       cy="877.72998"
+       cy="872.43823"
        rx="23.247152"
        ry="6.4832697" />
     <text
        xml:space="preserve"
-       transform="matrix(0.2645833,0,0,0.2645833,58.437827,12.861785)"
+       transform="matrix(0.2645833,0,0,0.2645833,58.437827,7.570117)"
        id="text9-6"
        style="font-size:14.6667px;font-family:sans-serif;-inkscape-font-specification:sans-serif;text-align:center;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect21-4);display:inline;fill:#000000;stroke:none;stroke-width:1"
        x="75.261368"
        y="0"><tspan
          x="198.27118"
          y="3264.6359"
-         id="tspan36">Conseil disciplinaire
+         id="tspan24">Conseil disciplinaire
 </tspan><tspan
-         x="238.25258"
+         x="208.18584"
          y="3282.9694"
-         id="tspan37">des élus</tspan></text>
+         id="tspan25">national des élus</tspan></text>
     <ellipse
        style="fill:#e3d7f4;stroke:#7137c8;stroke-width:0.264583"
        id="path2-5-5"
@@ -490,11 +528,11 @@
        y="0"><tspan
          x="192.19183"
          y="3264.6359"
-         id="tspan38">Conseil constitutionel
+         id="tspan26">Conseil constitutionel
 </tspan><tspan
          x="215.13052"
          y="3282.9694"
-         id="tspan39">départemental</tspan></text>
+         id="tspan27">départemental</tspan></text>
     <ellipse
        style="fill:#e3d7f4;stroke:#7137c8;stroke-width:0.264583"
        id="path2-5-5-6"
@@ -511,11 +549,11 @@
        y="0"><tspan
          x="192.19183"
          y="3264.6359"
-         id="tspan40">Conseil constitutionel
+         id="tspan28">Conseil constitutionel
 </tspan><tspan
          x="237.99591"
          y="3282.9694"
-         id="tspan41">régional</tspan></text>
+         id="tspan29">régional</tspan></text>
     <g
        id="layer1-2"
        transform="translate(-106.19375,-33.060054)">
@@ -535,11 +573,11 @@
          y="0"><tspan
            x="192.19183"
            y="3264.6359"
-           id="tspan42">Conseil constitutionel
+           id="tspan30">Conseil constitutionel
 </tspan><tspan
            x="238.23056"
            y="3282.9694"
-           id="tspan43">national</tspan></text>
+           id="tspan31">national</tspan></text>
     </g>
     <path
        style="fill:#000000;stroke:#000000;stroke-width:0.264583;marker-end:url(#ArrowWide)"
@@ -561,23 +599,23 @@
        sodipodi:nodetypes="cc" />
     <path
        style="fill:#000000;stroke:#000000;stroke-width:0.264583;marker-end:url(#ArrowWide)"
-       d="m 117.62168,883.34148 -4.71534,7.98989"
+       d="m 113.91749,877.48458 -4.71534,13.30451"
        id="path25" />
     <path
        style="fill:#000000;stroke:#000000;stroke-width:0.264583;marker-end:url(#ArrowWide)"
-       d="m 121.68212,883.86541 -9.16873,20.56413"
+       d="m 123.26514,896.26242 -10.7456,8.16978"
        id="path26" />
     <path
        style="fill:#000000;stroke:#000000;stroke-width:0.264583;marker-end:url(#ArrowWide)"
-       d="m 126.52845,884.12737 -14.14604,32.87644"
+       d="m 126.52845,899.85641 -14.14604,17.52541"
        id="path27" />
     <path
        style="fill:#000000;stroke:#000000;stroke-width:0.264583;marker-end:url(#ArrowWide)"
-       d="m 130.71987,884.25834 -19.90924,46.1056"
+       d="m 130.71987,901.77042 -19.90924,28.54896"
        id="path28" />
     <path
        style="fill:#000000;stroke:#000000;stroke-width:0.264583;marker-end:url(#ArrowWide)"
-       d="m 135.69718,883.86541 -25.54146,59.0728"
+       d="m 135.69718,902.6499 -25.54146,40.29275"
        id="path29" />
     <ellipse
        style="fill:#ffeeaa;stroke:#d4aa00;stroke-width:0.264583"
@@ -593,7 +631,7 @@
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.6667px;font-family:sans-serif;-inkscape-font-specification:sans-serif;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect21-49);display:inline;fill:#000000;stroke:none;stroke-width:1"><tspan
          x="191.12891"
          y="3264.6359"
-         id="tspan44">Jury thématique</tspan></text>
+         id="tspan32">Jury thématique</tspan></text>
     <text
        xml:space="preserve"
        transform="matrix(0.2645833,0,0,0.2645833,4.7834565,-12.977681)"
@@ -601,22 +639,22 @@
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.6667px;font-family:sans-serif;-inkscape-font-specification:sans-serif;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect29);fill:#000000;stroke:none;stroke-width:1"><tspan
          x="46.039062"
          y="3560.3742"
-         id="tspan45">rémunérations:
+         id="tspan33">rémunérations:
 </tspan><tspan
          x="46.039062"
          y="3578.7077"
-         id="tspan46">- élites
+         id="tspan34">- élites
 </tspan><tspan
          x="46.039062"
          y="3597.0412"
-         id="tspan47">- élus
+         id="tspan35">- élus
 </tspan><tspan
          x="46.039062"
          y="3615.3747"
-         id="tspan48">- tirés au sort
+         id="tspan36">- tirés au sort
 </tspan><tspan
          x="46.039062"
          y="3633.7081"
-         id="tspan49">- fonctionnaires</tspan></text>
+         id="tspan37">- fonctionnaires</tspan></text>
   </g>
 </svg>
