@@ -72,4 +72,14 @@ ToDo
 
 Réflexions sur d'autres formes d'organisations.
 
+#### Mélange tirage-au-sort et élection
+
+Election de tirés-au-sort ou tirage-au-sort d'élus?
+
 ![autres_organizations.svg](./svg/autres_organizations.svg)
+
+#### Volontaires
+
+Pour réduire le nombre de *jurys permanents*, on peut imaginer des jurys formés de volontaires d'autres jurys.
+
+![volontaires.svg](./svg/volontaires.svg)
