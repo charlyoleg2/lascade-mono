@@ -31,6 +31,34 @@ total: 70 = 36+10+7+9*3
 
 ## Constitution
 
+### Les entités de pouvoir
+
+1. Jurys
+2. Elites
+3. Elus
+
+#### Jury
+
+Un jury est une assmeblées de citoyens tirés au sort.
+Un jury détermine la volonté du peuple.
+C'est la plus haute autorité des instituions.
+Lorsqu'un citoyen est tiré au sort, il a le devoir de participer à un jury et est indemnisé en conséquence.
+Après la mission accomplie, les anciens tirés au sort ne jouissent d'aucun avantage.
+
+#### Elite
+
+Haut-fonctionnaire ayant étudié cette science et ayant réussit les concours d'entrée à la fonction publique.
+Les élites proposent les lois et les projets. Puis, si ces-derniers sont acceptés par un jury, ils les mettent en oeuvre.
+Ils sont rémunérés de leur études jusqu'à leur retraite.
+Ils progressent dans leurs carrières en fonction des résultats de leurs projets évalués par leurs pairs et des jurys.
+
+#### Elus
+
+Membre d'une assemblée élues à la proportionnelle à partir de listes de candidats.
+Les élus sont les tribuns d'intérêts particuliers et incarne le pouvoir locale.
+Un élu commence toujours son parcours en tant que représentant de quartier.
+Après ce premier mandat, il peut canditer au prochain échelon afin que les électeurs puissent le juger sur ses résultats.
+
 ### Les échelles territoriales
 
 ![echelle_territoriale.svg](./svg/echelle_territoriale.svg)
@@ -42,6 +70,7 @@ total: 70 = 36+10+7+9*3
 ### Pouvoir Législatif
 
 Les travaux législatifs et les grands projects sont menés par le binôme *élites* / *jury thématique*.
+Les élites proposent. Le jury dispose.
 
 ![parcours_elites.svg](./svg/parcours_elites.svg)
 ![initiatives.svg](./svg/initiatives.svg)
