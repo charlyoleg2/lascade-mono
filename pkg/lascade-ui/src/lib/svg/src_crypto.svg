@@ -1,0 +1,491 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="600"
+   height="3000"
+   viewBox="0 0 158.75 793.75"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.3 (0d15f75042, 2025-12-25)"
+   sodipodi:docname="src_crypto.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="px"
+     inkscape:zoom="1.5696829"
+     inkscape:cx="234.12372"
+     inkscape:cy="611.90703"
+     inkscape:window-width="1853"
+     inkscape:window-height="1131"
+     inkscape:window-x="0"
+     inkscape:window-y="0"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs1">
+    <rect
+       x="39.498424"
+       y="894.44817"
+       width="352.93753"
+       height="76.448562"
+       id="rect26" />
+    <rect
+       x="16.563855"
+       y="821.18497"
+       width="522.3985"
+       height="61.795921"
+       id="rect25" />
+    <rect
+       x="33.12771"
+       y="793.15383"
+       width="575.27543"
+       height="73.900277"
+       id="rect24" />
+    <rect
+       x="31.216496"
+       y="758.75197"
+       width="515.39072"
+       height="45.869137"
+       id="rect23" />
+    <rect
+       x="29.305282"
+       y="704.60091"
+       width="567.63057"
+       height="59.884707"
+       id="rect22" />
+    <rect
+       x="28.031139"
+       y="676.56977"
+       width="414.73345"
+       height="56.69935"
+       id="rect21" />
+    <rect
+       x="78.996847"
+       y="646.62742"
+       width="524.94679"
+       height="40.772566"
+       id="rect20" />
+    <rect
+       x="82.182204"
+       y="614.77385"
+       width="313.43911"
+       height="36.950138"
+       id="rect19" />
+    <rect
+       x="73.263205"
+       y="580.372"
+       width="377.78331"
+       height="33.764781"
+       id="rect18" />
+    <rect
+       x="64.344206"
+       y="558.0745"
+       width="408.16023"
+       height="42.046709"
+       id="rect17" />
+    <rect
+       x="71.989062"
+       y="571.453"
+       width="327.45468"
+       height="38.861352"
+       id="rect16" />
+    <rect
+       x="85.175356"
+       y="453.5948"
+       width="256.93196"
+       height="57.973493"
+       id="rect15" />
+    <rect
+       x="387.97645"
+       y="151.62298"
+       width="326.6964"
+       height="41.409637"
+       id="rect14" />
+    <marker
+       style="overflow:visible"
+       id="ArrowWide"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Wide arrow"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         style="fill:none;stroke:context-stroke;stroke-width:1;stroke-linecap:butt"
+         d="M 3,-3 0,0 3,3"
+         transform="rotate(180,0.125,0)"
+         sodipodi:nodetypes="ccc"
+         id="path1" />
+    </marker>
+    <rect
+       x="193.03262"
+       y="424.28952"
+       width="157.35662"
+       height="38.861352"
+       id="rect13" />
+    <rect
+       x="199.40333"
+       y="371.71448"
+       width="157.35662"
+       height="25.818045"
+       id="rect12" />
+    <rect
+       x="205.13697"
+       y="322.99517"
+       width="145.88934"
+       height="34.727264"
+       id="rect11" />
+    <rect
+       x="214.05597"
+       y="258.65097"
+       width="156.71955"
+       height="43.933285"
+       id="rect10" />
+    <rect
+       x="220.12894"
+       y="196.85505"
+       width="161.4768"
+       height="45.232066"
+       id="rect9" />
+    <rect
+       x="219.3223"
+       y="136.33327"
+       width="169.9283"
+       height="38.511385"
+       id="rect8" />
+    <rect
+       x="218.51547"
+       y="88.552917"
+       width="163.72734"
+       height="34.37704"
+       id="rect7" />
+    <rect
+       x="57.505891"
+       y="354.84874"
+       width="130.43016"
+       height="39.498424"
+       id="rect6" />
+    <rect
+       x="51.134797"
+       y="293.05282"
+       width="165.46946"
+       height="49.054494"
+       id="rect5" />
+    <rect
+       x="56.69935"
+       y="218.51547"
+       width="136.33327"
+       height="45.869137"
+       id="rect4" />
+    <rect
+       x="50.328636"
+       y="172.64634"
+       width="155.44541"
+       height="26.756997"
+       id="rect3" />
+    <rect
+       x="44.594994"
+       y="113.3987"
+       width="133.78498"
+       height="35.675995"
+       id="rect2" />
+    <rect
+       x="18.475069"
+       y="21.660425"
+       width="294.32696"
+       height="63.707133"
+       id="rect1" />
+    <marker
+       style="overflow:visible"
+       id="ArrowWide-7"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Wide arrow"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         style="fill:none;stroke:context-stroke;stroke-width:1;stroke-linecap:butt"
+         d="M 3,-3 0,0 3,3"
+         transform="rotate(180,0.125,0)"
+         sodipodi:nodetypes="ccc"
+         id="path1-5" />
+    </marker>
+    <marker
+       style="overflow:visible"
+       id="ArrowWide-7-1"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       inkscape:stockid="Wide arrow"
+       markerWidth="1"
+       markerHeight="1"
+       viewBox="0 0 1 1"
+       inkscape:isstock="true"
+       inkscape:collect="always"
+       preserveAspectRatio="xMidYMid">
+      <path
+         style="fill:none;stroke:context-stroke;stroke-width:1;stroke-linecap:butt"
+         d="M 3,-3 0,0 3,3"
+         transform="rotate(180,0.125,0)"
+         sodipodi:nodetypes="ccc"
+         id="path1-5-2" />
+    </marker>
+  </defs>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <text
+       xml:space="preserve"
+       transform="scale(0.26458333)"
+       id="text1"
+       style="font-size:14.6667px;font-family:sans-serif;-inkscape-font-specification:sans-serif;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect1);display:inline;fill:#000000;stroke:none"><tspan
+         x="18.474609"
+         y="35.005023"
+         id="tspan1">src_crypto.svg</tspan></text>
+    <text
+       xml:space="preserve"
+       transform="matrix(0.26458333,0,0,0.26458333,60.520034,11.735633)"
+       id="text2"
+       style="font-size:14.6667px;font-family:sans-serif;-inkscape-font-specification:sans-serif;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect2);display:inline;fill:#000000"><tspan
+         x="44.595703"
+         y="126.7433"
+         id="tspan2">decrypt()</tspan></text>
+    <text
+       xml:space="preserve"
+       transform="matrix(0.26458333,0,0,0.26458333,32.627785,47.096946)"
+       id="text3"
+       style="font-size:14.6667px;font-family:sans-serif;-inkscape-font-specification:sans-serif;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect3);display:inline;fill:#000000"><tspan
+         x="50.328125"
+         y="185.99135"
+         id="tspan3">deriveBits()</tspan></text>
+    <text
+       xml:space="preserve"
+       transform="matrix(0.26458333,0,0,0.26458333,7.3208794,34.642534)"
+       id="text4"
+       style="font-size:14.6667px;font-family:sans-serif;-inkscape-font-specification:sans-serif;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect4);display:inline;fill:#000000"><tspan
+         x="56.699219"
+         y="231.86049"
+         id="tspan4">deriveKey()</tspan></text>
+    <text
+       xml:space="preserve"
+       transform="matrix(0.26458333,0,0,0.26458333,9.4014971,-45.454416)"
+       id="text5"
+       style="font-size:14.6667px;font-family:sans-serif;-inkscape-font-specification:sans-serif;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect5);display:inline;fill:#000000"><tspan
+         x="51.134766"
+         y="306.3976"
+         id="tspan5">digest()</tspan></text>
+    <text
+       xml:space="preserve"
+       transform="matrix(0.26458333,0,0,0.26458333,8.2593646,-51.743836)"
+       id="text6"
+       style="font-size:14.6667px;font-family:sans-serif;-inkscape-font-specification:sans-serif;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect6);display:inline;fill:#000000"><tspan
+         x="57.505859"
+         y="368.19448"
+         id="tspan6">encrypt()</tspan></text>
+    <text
+       xml:space="preserve"
+       transform="matrix(0.26458333,0,0,0.26458333,-35.774386,44.664918)"
+       id="text7"
+       style="font-size:14.6667px;font-family:sans-serif;-inkscape-font-specification:sans-serif;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect7);display:inline;fill:#000000"><tspan
+         x="218.51562"
+         y="101.8976"
+         id="tspan7">exportKey()</tspan></text>
+    <text
+       xml:space="preserve"
+       transform="matrix(0.26458333,0,0,0.26458333,-35.546043,47.548744)"
+       id="text8"
+       style="font-size:14.6667px;font-family:sans-serif;-inkscape-font-specification:sans-serif;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect8);display:inline;fill:#000000"><tspan
+         x="219.32227"
+         y="149.67885"
+         id="tspan8">generateKey()</tspan></text>
+    <text
+       xml:space="preserve"
+       transform="matrix(0.26458333,0,0,0.26458333,9.4392741,16.099064)"
+       id="text9"
+       style="font-size:14.6667px;font-family:sans-serif;-inkscape-font-specification:sans-serif;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect9);display:inline;fill:#000000"><tspan
+         x="220.12891"
+         y="210.20034"
+         id="tspan9">importKey()</tspan></text>
+    <text
+       xml:space="preserve"
+       transform="matrix(0.26458333,0,0,0.26458333,-33.037458,-13.270982)"
+       id="text10"
+       style="font-size:14.6667px;font-family:sans-serif;-inkscape-font-specification:sans-serif;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect10);display:inline;fill:#000000"><tspan
+         x="214.05664"
+         y="271.99526"
+         id="tspan10">sign()</tspan></text>
+    <text
+       xml:space="preserve"
+       transform="matrix(0.26458333,0,0,0.26458333,14.68687,-9.8785423)"
+       id="text11"
+       style="font-size:14.6667px;font-family:sans-serif;-inkscape-font-specification:sans-serif;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect11);display:inline;fill:#000000"><tspan
+         x="205.13672"
+         y="336.34096"
+         id="tspan11">unwrapKey()</tspan></text>
+    <text
+       xml:space="preserve"
+       transform="matrix(0.26458333,0,0,0.26458333,23.935301,-43.131624)"
+       id="text12"
+       style="font-size:14.6667px;font-family:sans-serif;-inkscape-font-specification:sans-serif;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect12);display:inline;fill:#000000"><tspan
+         x="199.4043"
+         y="385.05971"
+         id="tspan12">verify()</tspan></text>
+    <text
+       xml:space="preserve"
+       transform="matrix(0.26458333,0,0,0.26458333,-28.419648,-36.526092)"
+       id="text13"
+       style="font-size:14.6667px;font-family:sans-serif;-inkscape-font-specification:sans-serif;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect13);display:inline;fill:#000000"><tspan
+         x="193.0332"
+         y="437.63393"
+         id="tspan13">wrapKey()</tspan></text>
+    <path
+       style="fill:#000000;stroke:#000000;stroke-width:0.529167;marker-end:url(#ArrowWide)"
+       d="M 22.418275,47.700922 H 91.695802"
+       id="path14" />
+    <path
+       style="fill:#000000;stroke:#000000;stroke-width:0.529167;marker-end:url(#ArrowWide-7)"
+       d="M 22.418275,60.876825 H 91.695802"
+       id="path14-6" />
+    <path
+       style="fill:#000000;stroke:#000000;stroke-width:0.529167;marker-end:url(#ArrowWide-7-1)"
+       d="M 22.418275,73.65484 H 91.695802"
+       id="path14-6-9" />
+    <text
+       xml:space="preserve"
+       transform="matrix(0.26458333,0,0,0.26458333,-98.850428,99.61805)"
+       id="text14"
+       style="font-size:14.6667px;font-family:sans-serif;-inkscape-font-specification:sans-serif;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect14);display:inline;fill:#000000;stroke:none;stroke-width:2"><tspan
+         x="387.97656"
+         y="164.96791"
+         id="tspan14">decrypt(algorithm, key, data): ArrayBuffer</tspan></text>
+    <text
+       xml:space="preserve"
+       transform="matrix(0.26458333,0,0,0.26458333,-18.734383,4.5510784)"
+       id="text15"
+       style="font-size:14.6667px;font-family:sans-serif;-inkscape-font-specification:sans-serif;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect15);display:inline;fill:#000000;stroke:none;stroke-width:2"><tspan
+         x="85.175781"
+         y="466.94057"
+         id="tspan15">digest(algorithm, data): ArrayBuffer</tspan></text>
+    <text
+       xml:space="preserve"
+       transform="matrix(0.26458333,0,0,0.26458333,-15.245188,-18.372872)"
+       id="text16"
+       style="font-size:14.6667px;font-family:sans-serif;-inkscape-font-specification:sans-serif;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect16);display:inline;fill:#000000;stroke:none;stroke-width:2"><tspan
+         x="71.988281"
+         y="584.79799"
+         id="tspan16">encrypt(algorithm, key, data): ArrayBuffer</tspan></text>
+    <text
+       xml:space="preserve"
+       transform="matrix(0.26458333,0,0,0.26458333,-13.632641,-0.67423384)"
+       id="text17"
+       style="font-size:14.6667px;font-family:sans-serif;-inkscape-font-specification:sans-serif;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect17);display:inline;fill:#000000;stroke:none;stroke-width:2"><tspan
+         x="64.34375"
+         y="571.41909"
+         id="tspan17">sign(algorithm, key, data): ArrayBuffer signature</tspan></text>
+    <text
+       xml:space="preserve"
+       transform="matrix(0.26458333,0,0,0.26458333,-15.992461,1.0113508)"
+       id="text18"
+       style="font-size:14.6667px;font-family:sans-serif;-inkscape-font-specification:sans-serif;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect18);display:inline;fill:#000000;stroke:none;stroke-width:2"><tspan
+         x="73.263672"
+         y="593.71596"
+         id="tspan18">verify(algorithm, key, signature, data): boolean</tspan></text>
+    <text
+       xml:space="preserve"
+       transform="matrix(0.26458333,0,0,0.26458333,-18.520839,0)"
+       id="text19"
+       style="font-size:14.6667px;font-family:sans-serif;-inkscape-font-specification:sans-serif;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect19);display:inline;fill:#000000;stroke:none;stroke-width:2"><tspan
+         x="82.181641"
+         y="628.1183"
+         id="tspan19">exportKey(format, key): ArrayBuffer key</tspan></text>
+    <text
+       xml:space="preserve"
+       transform="matrix(0.26458333,0,0,0.26458333,-16.933338,0)"
+       id="text20"
+       style="font-size:14.6667px;font-family:sans-serif;-inkscape-font-specification:sans-serif;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect20);display:inline;fill:#000000;stroke:none;stroke-width:2"><tspan
+         x="78.996094"
+         y="659.97182"
+         id="tspan20">importKey(format, keyData, algorithm, extractable, keyUsages): CryptoKey</tspan></text>
+    <text
+       xml:space="preserve"
+       transform="matrix(0.26458333,0,0,0.26458333,-3.7041668,0)"
+       id="text21"
+       style="font-size:14.6667px;font-family:sans-serif;-inkscape-font-specification:sans-serif;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect21);display:inline;fill:#000000;stroke:none;stroke-width:2"><tspan
+         x="28.03125"
+         y="689.91518"
+         id="tspan21">wrapKey(format, key, wrappingKey, wrapAlgo): ArrayBuffer</tspan></text>
+    <text
+       xml:space="preserve"
+       transform="matrix(0.26458333,0,0,0.26458333,-3.7041668,0)"
+       id="text22"
+       style="font-size:14.6667px;font-family:sans-serif;-inkscape-font-specification:sans-serif;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect22);display:inline;fill:#000000;stroke:none;stroke-width:2"><tspan
+         x="29.304688"
+         y="717.94643"
+         id="tspan22">unwrapKey(format, wrappedKey, unwrappingKey, unwrapAlgo,
+</tspan><tspan
+         x="29.304688"
+         y="736.2798"
+         id="tspan28">  unwrappedKeyAlgo, extractable, keyUsages): CryptoKey</tspan></text>
+    <text
+       xml:space="preserve"
+       transform="matrix(0.26458333,0,0,0.26458333,-3.7041668,0)"
+       id="text23"
+       style="font-size:14.6667px;font-family:sans-serif;-inkscape-font-specification:sans-serif;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect23);display:inline;fill:#000000;stroke:none;stroke-width:2"><tspan
+         x="31.216797"
+         y="772.09682"
+         id="tspan29">generateKey(algorithm, extractable, keyUsages): CryptoKey</tspan></text>
+    <text
+       xml:space="preserve"
+       transform="matrix(0.26458333,0,0,0.26458333,-4.7625002,0)"
+       id="text24"
+       style="font-size:14.6667px;font-family:sans-serif;-inkscape-font-specification:sans-serif;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect24);display:inline;fill:#000000;stroke:none;stroke-width:2"><tspan
+         x="33.126953"
+         y="806.49916"
+         id="tspan30">deriveKey(algorithm, baseKey, derivedKeyType, extractable, keyUsages): CryptoKey</tspan></text>
+    <text
+       xml:space="preserve"
+       transform="scale(0.26458333)"
+       id="text25"
+       style="font-size:14.6667px;font-family:sans-serif;-inkscape-font-specification:sans-serif;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect25);display:inline;fill:#000000;stroke:none;stroke-width:2"><tspan
+         x="16.564453"
+         y="834.53041"
+         id="tspan31">deriveBits(algorithm, baseKey, length): ArrayBuffer</tspan></text>
+    <text
+       xml:space="preserve"
+       transform="scale(0.26458333)"
+       id="text26"
+       style="font-size:14.6667px;font-family:sans-serif;-inkscape-font-specification:sans-serif;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect26);fill:#000000;stroke:none;stroke-width:2"><tspan
+         x="39.498047"
+         y="907.79213"
+         id="tspan32">wrapKey() = exportKey() + encrypt()
+</tspan><tspan
+         x="39.498047"
+         y="926.12551"
+         id="tspan33">unwrapKey() = decrypt() + importKey()
+</tspan><tspan
+         x="39.498047"
+         y="944.45888"
+         id="tspan34">deriveBits() = deriveKey() + exportKey()</tspan></text>
+  </g>
+</svg>
