@@ -143,4 +143,4 @@ function validCitoyen(
 }
 
 export type { tCitoyen, tErrField, tValidCitoyen };
-export { zErrField, cErrField0, cCitoyen0, cValidCitoyen0, validCitoyen };
+export { zCitoyen, zErrField, cErrField0, cCitoyen0, cValidCitoyen0, validCitoyen };
