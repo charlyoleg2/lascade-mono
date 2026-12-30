@@ -40,7 +40,7 @@ total: 70 = 36+10+7+9*3
 #### Jury
 
 Un jury est une assemblée de citoyens tirés au sort.
-Un jury détermine la volonté du peuple.
+Un jury détermine la volonté du peuple (Echantillon gaussien).
 C'est la plus haute autorité des institutions.
 Lorsqu'un citoyen est tiré au sort, il a le devoir de participer à un jury et est indemnisé en conséquence.
 Après la mission accomplie, les anciens tirés au sort ne jouissent d'aucun avantage.
