@@ -17,6 +17,7 @@
 	let valErr = $state('');
 	let valErrField: tErrField = $state(cErrField0);
 	let aHash = $state('');
+	let bHash = $state('');
 
 	async function actionCalc() {
 		const valCitoyen: tValidCitoyen = validCitoyen(
@@ -35,7 +36,8 @@
 		valErr = preErrMsg + valCitoyen.errMsg;
 		valErrField = valCitoyen.errField;
 		const oneC = await genOneCitoyen(valCitoyen.citoyen);
-		aHash = shortify(oneC.hashA, 'A');
+		aHash = shortify(oneC.hashA);
+		bHash = shortify(oneC.hashB);
 	}
 </script>
 
@@ -85,7 +87,8 @@
 		<!--button onclick={actionCalc}>Cancel</button-->
 	</div>
 	<p class="errMsg">{valErr}</p>
-	A-hash: {aHash}
+	<p>A-hash: {aHash}</p>
+	<p>B-hash: {bHash}</p>
 </section>
 
 <style>

@@ -1,5 +1,7 @@
 // cryptic.ts
 
+//import { getKeyPair } from './localKey.ts';
+
 function binomeA1(aByte: number): string {
 	// 10 * 25 = 260 > 256 -> Z6, Z7, Z8, Z9 are never used
 	const one = Math.floor(aByte / 10);
@@ -21,19 +23,19 @@ function binome1A(aByte: number): string {
 	return rStr;
 }
 
-function shortify(aLong: string, aFirst: string): string {
-	const letterFirst = aFirst.length === 1 ? false : true;
-	const rShort = letterFirst ? aLong.slice(0, 10) : aLong.slice(1, 11);
-	return rShort;
-}
-
-async function digestA1(aStr: string, aFirst: string): Promise<[string, string]> {
-	let rHashLongStr: string;
-	const letterFirst = aFirst.length === 1 ? false : true;
+function str2Buf(aStr: string): ArrayBuffer {
 	const stringEncoder = new TextEncoder();
 	const msgUint8 = stringEncoder.encode(aStr);
+	const rBuf = new ArrayBuffer(msgUint8.byteLength);
+	new Uint8Array(rBuf).set(msgUint8);
+	return rBuf;
+}
+
+async function bufDigestA1(aBuf: ArrayBuffer, aFirst: string): Promise<string> {
+	let rHashLongStr: string;
+	const hashBuffer = await globalThis.crypto.subtle.digest('SHA-256', aBuf);
+	const letterFirst = aFirst.length === 1 ? false : true;
 	// SHA-1, SHA-256, SHA-384, SHA-512
-	const hashBuffer = await globalThis.crypto.subtle.digest('SHA-256', msgUint8);
 	//const rHashStr = new Uint8Array(hashBuffer).toHex();
 	const hashArray = Array.from(new Uint8Array(hashBuffer));
 	if (letterFirst) {
@@ -41,20 +43,32 @@ async function digestA1(aStr: string, aFirst: string): Promise<[string, string]>
 	} else {
 		rHashLongStr = aFirst[0] + aFirst[0] + hashArray.map((bb) => binome1A(bb)).join('');
 	}
-	const rHashShortStr = shortify(rHashLongStr, aFirst);
-	return [rHashLongStr, rHashShortStr];
+	return rHashLongStr;
 }
 
-async function longA1(aStr: string, aFirst: string): Promise<string> {
-	const hashLS = await digestA1(aStr, aFirst);
-	const rHash = hashLS[0];
-	return rHash;
+async function strDigestA1(aStr: string, aFirst: string): Promise<string> {
+	const msgUnit8 = str2Buf(aStr);
+	const rHashLong = await bufDigestA1(msgUnit8, aFirst);
+	return rHashLong;
 }
 
-async function shortA1(aStr: string, aFirst: string): Promise<string> {
-	const hashLS = await digestA1(aStr, aFirst);
-	const rHash = hashLS[1];
-	return rHash;
+function shortify(aLong: string): string {
+	const letterFirst = aLong[0] === aLong[1] ? false : true;
+	const rShort = letterFirst ? aLong.slice(0, 10) : aLong.slice(1, 11);
+	return rShort;
 }
 
-export { digestA1, longA1, shortA1, shortify };
+async function strSignature(aStr: string, aKey: CryptoKeyPair): Promise<ArrayBuffer> {
+	const msgUnit8 = str2Buf(aStr);
+	const rSignature = await globalThis.crypto.subtle.sign(
+		{
+			name: 'ECDSA',
+			hash: { name: 'SHA-384' }
+		},
+		aKey.privateKey,
+		msgUnit8
+	);
+	return rSignature;
+}
+
+export { str2Buf, bufDigestA1, strDigestA1, shortify, strSignature };
