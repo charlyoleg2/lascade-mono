@@ -21,9 +21,14 @@ function binome1A(aByte: number): string {
 	return rStr;
 }
 
+function shortify(aLong: string, aFirst: string): string {
+	const letterFirst = aFirst.length === 1 ? false : true;
+	const rShort = letterFirst ? aLong.slice(0, 10) : aLong.slice(1, 11);
+	return rShort;
+}
+
 async function digestA1(aStr: string, aFirst: string): Promise<[string, string]> {
 	let rHashLongStr: string;
-	let rHashShortStr: string;
 	const letterFirst = aFirst.length === 1 ? false : true;
 	const stringEncoder = new TextEncoder();
 	const msgUint8 = stringEncoder.encode(aStr);
@@ -33,11 +38,10 @@ async function digestA1(aStr: string, aFirst: string): Promise<[string, string]>
 	const hashArray = Array.from(new Uint8Array(hashBuffer));
 	if (letterFirst) {
 		rHashLongStr = hashArray.map((bb) => binomeA1(bb)).join('');
-		rHashShortStr = rHashLongStr.slice(0, 10);
 	} else {
 		rHashLongStr = aFirst[0] + aFirst[0] + hashArray.map((bb) => binome1A(bb)).join('');
-		rHashShortStr = rHashLongStr.slice(1, 11);
 	}
+	const rHashShortStr = shortify(rHashLongStr, aFirst);
 	return [rHashLongStr, rHashShortStr];
 }
 
@@ -53,4 +57,4 @@ async function shortA1(aStr: string, aFirst: string): Promise<string> {
 	return rHash;
 }
 
-export { digestA1, longA1, shortA1 };
+export { digestA1, longA1, shortA1, shortify };

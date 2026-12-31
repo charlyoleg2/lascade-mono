@@ -1,6 +1,6 @@
 <script lang="ts">
 	import type { tErrField, tValidCitoyen } from 'lascade-lib';
-	import { cErrField0, validCitoyen, genOneCitoyen } from 'lascade-lib';
+	import { cErrField0, validCitoyen, genOneCitoyen, shortify } from 'lascade-lib';
 
 	// inputs
 	let familyNameCurrent = $state('');
@@ -35,7 +35,7 @@
 		valErr = preErrMsg + valCitoyen.errMsg;
 		valErrField = valCitoyen.errField;
 		const oneC = await genOneCitoyen(valCitoyen.citoyen);
-		aHash = oneC.hashA;
+		aHash = shortify(oneC.hashA, 'A');
 	}
 </script>
 
