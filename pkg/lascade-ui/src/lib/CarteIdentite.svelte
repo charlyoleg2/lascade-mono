@@ -1,6 +1,8 @@
 <script lang="ts">
 	import type { tErrField, tValidCitoyen } from 'lascade-lib';
 	import { cErrField0, validCitoyen, genOneCitoyen, shortify } from 'lascade-lib';
+	// svelte component
+	import QRCode from '@castlenine/svelte-qrcode';
 
 	// inputs
 	let familyNameCurrent = $state('');
@@ -89,6 +91,7 @@
 	<p class="errMsg">{valErr}</p>
 	<p>A-hash: {aHash}</p>
 	<p>B-hash: {bHash}</p>
+	<QRCode data={aHash} />
 </section>
 
 <style>
