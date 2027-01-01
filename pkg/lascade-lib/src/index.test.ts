@@ -8,7 +8,7 @@ describe('lascade-lib suit', () => {
 		expect(2 + 2).toBe(4);
 	});
 	it('digestA1', async () => {
-		const hashLong = await dut.strDigestA1('bonjour la compagnie', '');
+		const hashLong = await dut.digestA1('bonjour la compagnie', '');
 		//                       123456789_123456789_123456789_123456789_123456789_123456789_1234567890
 		expect(hashLong).toBe('O0N2O7C9W8L9I0B9P2N8M7Z3F1E0E3Z3M2I2Y0J0N3B8L6G7G7K6B5A8Z0K6V6D6');
 		expect(dut.shortify(hashLong)).toBe('O0N2O7C9W8');
@@ -16,7 +16,7 @@ describe('lascade-lib suit', () => {
 		//expect(hashStr[1]).toBe('8c84931de4');
 	});
 	it('digestA1-A', async () => {
-		const hashLong = await dut.strDigestA1('bonjour la compagnie', 'A');
+		const hashLong = await dut.digestA1('bonjour la compagnie', 'A');
 		const hashShort = dut.shortify(hashLong);
 		//                       123456789_123456789_123456789_123456789_123456789_123456789_1234567890
 		expect(hashLong).toBe('AA5K5C5R1D8U4P3C0T5W5I4X9T1Z1O1R9T4S3E9G3M5D0S4M2P2P4C0P0I9Q4C8I1K');

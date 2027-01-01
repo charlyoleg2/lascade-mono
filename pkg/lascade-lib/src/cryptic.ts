@@ -2,6 +2,14 @@
 
 //import { getKeyPair } from './localKey.ts';
 
+function str2Buf(aStr: string): ArrayBuffer {
+	const stringEncoder = new TextEncoder();
+	const msgUint8 = stringEncoder.encode(aStr);
+	const rBuf = new ArrayBuffer(msgUint8.byteLength);
+	new Uint8Array(rBuf).set(msgUint8);
+	return rBuf;
+}
+
 function binomeA1(aByte: number): string {
 	// 10 * 25 = 260 > 256 -> Z6, Z7, Z8, Z9 are never used
 	const one = Math.floor(aByte / 10);
@@ -23,21 +31,12 @@ function binome1A(aByte: number): string {
 	return rStr;
 }
 
-function str2Buf(aStr: string): ArrayBuffer {
-	const stringEncoder = new TextEncoder();
-	const msgUint8 = stringEncoder.encode(aStr);
-	const rBuf = new ArrayBuffer(msgUint8.byteLength);
-	new Uint8Array(rBuf).set(msgUint8);
-	return rBuf;
-}
-
-async function bufDigestA1(aBuf: ArrayBuffer, aFirst: string): Promise<string> {
+function buf2A1(aBuf: ArrayBuffer, aFirst: string): string {
 	let rHashLongStr: string;
-	const hashBuffer = await globalThis.crypto.subtle.digest('SHA-256', aBuf);
 	const letterFirst = aFirst.length === 1 ? false : true;
 	// SHA-1, SHA-256, SHA-384, SHA-512
-	//const rHashStr = new Uint8Array(hashBuffer).toHex();
-	const hashArray = Array.from(new Uint8Array(hashBuffer));
+	//const rHashStr = new Uint8Array(aBuf).toHex();
+	const hashArray = Array.from(new Uint8Array(aBuf));
 	if (letterFirst) {
 		rHashLongStr = hashArray.map((bb) => binomeA1(bb)).join('');
 	} else {
@@ -46,29 +45,31 @@ async function bufDigestA1(aBuf: ArrayBuffer, aFirst: string): Promise<string> {
 	return rHashLongStr;
 }
 
-async function strDigestA1(aStr: string, aFirst: string): Promise<string> {
-	const msgUnit8 = str2Buf(aStr);
-	const rHashLong = await bufDigestA1(msgUnit8, aFirst);
-	return rHashLong;
-}
-
 function shortify(aLong: string): string {
 	const letterFirst = aLong[0] === aLong[1] ? false : true;
 	const rShort = letterFirst ? aLong.slice(0, 10) : aLong.slice(1, 11);
 	return rShort;
 }
 
-async function strSignature(aStr: string, aKey: CryptoKeyPair): Promise<ArrayBuffer> {
-	const msgUnit8 = str2Buf(aStr);
-	const rSignature = await globalThis.crypto.subtle.sign(
+async function digestA1(aStr: string, aFirst: string): Promise<string> {
+	const msgBuf = str2Buf(aStr);
+	const hashBuf = await globalThis.crypto.subtle.digest('SHA-256', msgBuf);
+	const rHashStr = buf2A1(hashBuf, aFirst);
+	return rHashStr;
+}
+
+async function signatureA1(aStr: string, aKey: CryptoKeyPair, aFirst: string): Promise<string> {
+	const msgBuf = str2Buf(aStr);
+	const signatureBuf = await globalThis.crypto.subtle.sign(
 		{
 			name: 'ECDSA',
 			hash: { name: 'SHA-384' }
 		},
 		aKey.privateKey,
-		msgUnit8
+		msgBuf
 	);
-	return rSignature;
+	const rSignatureStr = buf2A1(signatureBuf, aFirst);
+	return rSignatureStr;
 }
 
-export { str2Buf, bufDigestA1, strDigestA1, shortify, strSignature };
+export { shortify, digestA1, signatureA1 };
