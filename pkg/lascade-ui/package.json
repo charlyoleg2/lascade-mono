@@ -24,6 +24,7 @@
 	},
 	"dependencies": {
 		"@castlenine/svelte-qrcode": "^4.0.2",
+		"@zxing/browser": "^0.2.1",
 		"lascade-lib": "^0.1.0"
 	},
 	"devDependencies": {

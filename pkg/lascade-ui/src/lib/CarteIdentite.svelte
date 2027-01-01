@@ -3,6 +3,7 @@
 	import { cErrField0, validCitoyen, genOneCitoyen, genAllCitoyen, shortify } from 'lascade-lib';
 	// svelte component
 	import QRCode from '@castlenine/svelte-qrcode';
+	import QrScanner from './QrScanner.svelte';
 
 	// inputs
 	let familyNameCurrent = $state('');
@@ -18,9 +19,10 @@
 	let valOk = $state(true);
 	let valErr = $state('');
 	let valErrField: tErrField = $state(cErrField0);
-	let aHash = $state('');
-	let bHash = $state('');
-	let dHash = $state('');
+	let hashA = $state('');
+	let hashB = $state('');
+	let hashD = $state('');
+	let hashD2 = $state('');
 
 	async function actionCalc() {
 		const valCitoyen: tValidCitoyen = validCitoyen(
@@ -39,11 +41,15 @@
 		valErr = preErrMsg + valCitoyen.errMsg;
 		valErrField = valCitoyen.errField;
 		const oneC = await genOneCitoyen(valCitoyen.citoyen);
-		aHash = shortify(oneC.hashA);
-		bHash = shortify(oneC.hashB);
+		hashA = shortify(oneC.hashA);
+		hashB = shortify(oneC.hashB);
 		//console.log(`dbg043: hashA-len: ${oneC.hashA.length} hashB-len: ${oneC.hashB.length}`);
 		const allC = await genAllCitoyen([valCitoyen.citoyen]);
-		dHash = shortify(allC.hashD);
+		hashD = shortify(allC.hashD);
+	}
+
+	function actionScan(aStr: string) {
+		hashD2 = aStr;
 	}
 </script>
 
@@ -93,12 +99,15 @@
 		<!--button onclick={actionCalc}>Cancel</button-->
 	</div>
 	<p class="errMsg">{valErr}</p>
-	<p>A-hash: {aHash}</p>
-	<p>B-hash: {bHash}</p>
-	<p>D-hash: {dHash}</p>
-	{#if dHash !== ''}
-		<QRCode data={dHash} anchorsOuterColor="red" anchorsInnerColor="blue" />
+	<p>hash-A: {hashA}</p>
+	<p>hash-B: {hashB}</p>
+	<p>hash-D: {hashD}</p>
+	{#if hashD !== ''}
+		<QRCode data={hashD} anchorsOuterColor="red" anchorsInnerColor="blue" />
 	{/if}
+	<h2>Scan</h2>
+	<QrScanner onScan={actionScan} />
+	<p>hash-D2: {hashD2}</p>
 </section>
 
 <style>
