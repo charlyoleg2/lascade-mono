@@ -2,7 +2,7 @@
 	import pkgMono from '../../../../package.json' with { type: 'json' };
 	import pkgLib from '../../../lascade-lib/package.json' with { type: 'json' };
 	import pkgUi from '../../package.json' with { type: 'json' };
-	//import pkgSrv from '../../../lascade-srv/package.json' with { type: 'json' };
+	import pkgSrv from '../../../lascade-srv/package.json' with { type: 'json' };
 </script>
 
 <section>
@@ -11,7 +11,7 @@
 		<li>lascade-mono: V{pkgMono.version}</li>
 		<li>lascade-lib: V{pkgLib.version}</li>
 		<li>lascade-ui: V{pkgUi.version}</li>
-		<!--li>lascade-srv: V{pkgSrv.version}</li-->
+		<li>lascade-srv: V{pkgSrv.version}</li>
 	</ol>
 	<h3>Liens</h3>
 	<ol>
