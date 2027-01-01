@@ -97,7 +97,7 @@
 	<p>B-hash: {bHash}</p>
 	<p>D-hash: {dHash}</p>
 	{#if dHash !== ''}
-		<QRCode data={dHash} />
+		<QRCode data={dHash} anchorsOuterColor="red" anchorsInnerColor="blue" />
 	{/if}
 </section>
 
