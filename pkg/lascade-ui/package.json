@@ -23,10 +23,10 @@
 		"clean": "rimraf .svelte-kit build"
 	},
 	"dependencies": {
+		"@castlenine/svelte-qrcode": "^4.0.2",
 		"lascade-lib": "^0.1.0"
 	},
 	"devDependencies": {
-		"@castlenine/svelte-qrcode": "^4.0.2",
 		"@eslint/js": "^10.0.1",
 		"@mdsvex/plugin-anchors": "^0.1.1",
 		"@mdsvex/plugin-code-blocks": "^0.1.1",
