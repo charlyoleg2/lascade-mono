@@ -28,7 +28,7 @@
 		"lascade-ui:clean": "npm -w lascade-ui run clean",
 		"lascade-ui:preview": "npm -w lascade-ui run preview",
 		"lascade-ui:version": "npm -w lascade-ui version patch",
-		"lascade-srv:ci": "npm -w lascadec run ci",
+		"lascade-srv:ci": "npm -w lascade-srv run ci",
 		"lascade-srv:copy_public": "npm -w lascade-srv run copy_public",
 		"lascade-srv:run": "npm -w lascade-srv run run",
 		"lascade-srv:clean": "npm -w lascade-srv run clean",
