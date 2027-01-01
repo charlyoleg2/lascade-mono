@@ -1,0 +1,92 @@
+{
+	"name": "lascade-srv",
+	"description": "feli-package lascade-srv for installing locally the web-ui webAppAbc",
+	"version": "0.1.0",
+	"private": false,
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/MYNAME/XYZ_mono.git"
+	},
+	"homepage": "https://MYNAME.github.io/XYZ_mono/",
+	"author": "MYNAME",
+	"license": "ISC",
+	"keywords": [
+		"feli",
+		"front-end locally installed"
+	],
+	"type": "module",
+	"exports": {
+		".": {
+			"types": "./dist/lascade-srv.d.ts",
+			"default": "./dist/lascade-srv.js"
+		}
+	},
+	"bin": {
+		"lascade-srv": "dist/lascade-srv.js"
+	},
+	"files": [
+		"dist/",
+		"!dist/**/*.d.ts",
+		"!dist/**/*.map",
+		"!dist/**/*.test.*",
+		"!dist/**/*.spec.*"
+	],
+	"engines": {
+		"node": ">=22.0.0"
+	},
+	"tsdown": {
+		"entry": [
+			"src/lascade-srv.ts"
+		],
+		"format": "esm",
+		"target": "esnext",
+		"fixedExtension": false,
+		"splitting": false,
+		"dts": false,
+		"sourcemap": false,
+		"clean": true
+	},
+	"prettier": {
+		"useTabs": true,
+		"singleQuote": true,
+		"trailingComma": "none",
+		"printWidth": 100,
+		"plugins": [],
+		"overrides": []
+	},
+	"scripts": {
+		"dev": "tsdown --watch",
+		"build": "tsdown",
+		"check": "tsc --noEmit",
+		"pretty": "prettier --check .",
+		"format": "prettier --write .",
+		"lint": "eslint .",
+		"test:unit": "vitest",
+		"test:unit:once": "vitest --run",
+		"clean_public": "rimraf dist/public",
+		"copy_ui": "mkdir -p dist && cp -r ../lascade-ui/build dist/public",
+		"checkCopy": "ls -l dist/public/index.html",
+		"copy_public": "run-s clean_public copy_ui checkCopy",
+		"ci": "run-s check build pretty lint test:unit:once copy_public",
+		"run": "node dist/lascade-srv.js",
+		"run-help": "node dist/lascade-srv.js --help",
+		"clean": "rimraf node_modules build dist tmp"
+	},
+	"dependencies": {
+		"feli": "^1.0.24"
+	},
+	"devDependencies": {
+		"@eslint/js": "^10.0.1",
+		"@types/eslint__js": "^8.42.3",
+		"@types/node": "^26.6.12",
+		"eslint": "^10.17.0",
+		"eslint-config-prettier": "^10.2.0",
+		"npm-run-all2": "^9.1.0",
+		"prettier": "^3.10.3",
+		"rimraf": "^6.1.5",
+		"tsdown": "^0.23.10",
+		"typescript": "^6.0.3",
+		"typescript-eslint": "^8.76.0",
+		"vitest": "^5.1.2"
+	}
+}
