@@ -6,6 +6,8 @@ title: Le protocole
 
 ## Les interactions
 
+![protocole_certification.svg](#lib/svg/protocole_certification.svg)
+
 ## Les messages
 
 ## Les vérifications
