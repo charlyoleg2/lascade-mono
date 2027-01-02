@@ -13,8 +13,8 @@ Usually, this mini-server package lascade-srv is part of a mono-repo containing 
 Requirements
 ------------
 
-- [node](https://nodejs.org) > 22.0.0
-- [npm](https://docs.npmjs.com/cli) > 11.0.0
+- [node](https://nodejs.org) > 24.0.0
+- [npm](https://docs.npmjs.com/cli) > 12.0.0
 
 
 Installation
