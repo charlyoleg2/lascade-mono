@@ -31,6 +31,7 @@ Membre d'une assemblée élues à la proportionnelle à partir de listes de cand
 Les élus sont les tribuns d'intérêts particuliers et incarne le pouvoir locale.
 Un élu commence toujours son parcours en tant que représentant de quartier.
 Après ce premier mandat, il peut canditer au prochain échelon afin que les électeurs puissent le juger sur ses résultats.
+A partir des élections cantonales, la moitié des candidats d'une liste doit déjà avoir été élus.
 
 ## Les échelles territoriales
 
@@ -44,6 +45,9 @@ Après ce premier mandat, il peut canditer au prochain échelon afin que les él
 
 Les travaux législatifs et les grands projects sont menés par le binôme *élites* / *jury thématique*.
 Les élites proposent. Le jury dispose.
+Les élites doivent constituer une liste de 10 personnes pour proposer un projet.
+La moitié d'une liste d'élites doit avoir les qualifications requises pour la taille du projet.
+Autrement dit, la moitié de l'équipe d'experts doit avoir prouvé son expérience.
 
 ![const_parcours_elites.svg](#lib/svg/const_parcours_elites.svg)
 ![const_initiatives.svg](#lib/svg/const_initiatives.svg)
