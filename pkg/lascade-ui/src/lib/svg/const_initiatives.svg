@@ -3,12 +3,12 @@
 
 <svg
    width="347.55231"
-   height="317.44775"
-   viewBox="0 0 91.956536 83.991374"
+   height="317.44788"
+   viewBox="0 0 91.956536 83.991407"
    version="1.1"
    id="svg1"
    inkscape:version="1.4.3 (0d15f75042, 2025-12-25)"
-   sodipodi:docname="svg_lascade.svg"
+   sodipodi:docname="src_constitution.svg"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns="http://www.w3.org/2000/svg"
@@ -24,8 +24,8 @@
      inkscape:deskcolor="#d1d1d1"
      inkscape:document-units="px"
      inkscape:zoom="1.4283557"
-     inkscape:cx="340.25138"
-     inkscape:cy="3427.3676"
+     inkscape:cx="361.25455"
+     inkscape:cy="3264.2429"
      inkscape:window-width="1853"
      inkscape:window-height="1131"
      inkscape:window-x="0"
@@ -36,7 +36,7 @@
        x="0"
        y="0"
        width="91.956535"
-       height="83.991371"
+       height="83.991409"
        id="page2"
        margin="0"
        bleed="0" />
@@ -122,41 +122,41 @@
      inkscape:label="Layer 1"
      inkscape:groupmode="layer"
      id="layer1"
-     transform="translate(-21.591475,-575.76727)">
+     transform="translate(-16.876129,-466.26648)">
     <rect
        style="fill:#ffffff;stroke:#ffffff;stroke-width:0.264583"
        id="rect48"
        width="91.691956"
        height="83.726791"
-       x="21.723766"
-       y="575.8996"
+       x="17.008421"
+       y="466.39877"
        inkscape:export-filename="initiatives.svg"
        inkscape:export-xdpi="96"
        inkscape:export-ydpi="96" />
     <ellipse
        style="fill:#e3d7f4;stroke:#7137c8;stroke-width:0.264583"
        id="path2-0"
-       cx="82.052383"
-       cy="608.93872"
+       cx="77.337036"
+       cy="499.4379"
        rx="22.87668"
        ry="9.6322861" />
     <ellipse
        style="fill:#ccffaa;stroke:#d4aa00;stroke-width:0.264583"
        id="path42-1-9-7"
-       cx="64.359512"
-       cy="583.9574"
+       cx="59.644165"
+       cy="474.45657"
        rx="14.217505"
        ry="5.2792339" />
     <ellipse
        style="fill:#e5ffd5;stroke:#d4aa00;stroke-width:0.264583"
        id="path42"
-       cx="64.467659"
-       cy="626.16376"
+       cx="59.752312"
+       cy="516.66296"
        rx="14.217505"
        ry="5.2792339" />
     <text
        xml:space="preserve"
-       transform="matrix(0.2645833,0,0,0.2645833,-0.68982635,50.54185)"
+       transform="matrix(0.2645833,0,0,0.2645833,-5.4051723,-58.958961)"
        id="text37"
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect38);display:inline;fill:#000000;stroke:none;stroke-width:1"><tspan
          x="210.73242"
@@ -165,13 +165,13 @@
     <ellipse
        style="fill:#ccffaa;stroke:#d4aa00;stroke-width:0.264583"
        id="path42-1"
-       cx="37.679756"
-       cy="590.94391"
+       cx="32.964409"
+       cy="481.44308"
        rx="14.217505"
        ry="5.2792339" />
     <text
        xml:space="preserve"
-       transform="matrix(0.2645833,0,0,0.2645833,-24.831883,15.851308)"
+       transform="matrix(0.2645833,0,0,0.2645833,-29.547229,-93.649503)"
        id="text37-5"
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect38-2);display:inline;fill:#000000;stroke:none;stroke-width:1"><tspan
          x="210.73242"
@@ -180,13 +180,13 @@
     <ellipse
        style="fill:#ccffaa;stroke:#d4aa00;stroke-width:0.264583"
        id="path42-1-9"
-       cx="96.316971"
-       cy="590.94391"
+       cx="91.601624"
+       cy="481.44308"
        rx="14.217505"
        ry="5.2792339" />
     <text
        xml:space="preserve"
-       transform="matrix(0.2645833,0,0,0.2645833,30.630326,15.851308)"
+       transform="matrix(0.2645833,0,0,0.2645833,25.91498,-93.649503)"
        id="text37-5-3"
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect38-2-6);display:inline;fill:#000000;stroke:none;stroke-width:1"><tspan
          x="210.73242"
@@ -194,7 +194,7 @@
          id="tspan3">abandons</tspan></text>
     <text
        xml:space="preserve"
-       transform="matrix(0.2645833,0,0,0.2645833,7.2556847,42.020981)"
+       transform="matrix(0.2645833,0,0,0.2645833,2.5403388,-67.47983)"
        id="text38"
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect39);display:inline;fill:#000000;stroke:none;stroke-width:1"><tspan
          x="88.212891"
@@ -202,7 +202,7 @@
          id="tspan4">élus</tspan></text>
     <text
        xml:space="preserve"
-       transform="matrix(0.2645833,0,0,0.2645833,8.2015153,41.650508)"
+       transform="matrix(0.2645833,0,0,0.2645833,3.4861694,-67.850303)"
        id="text39"
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect40);display:inline;fill:#000000;stroke:none;stroke-width:1"><tspan
          x="144.92188"
@@ -210,7 +210,7 @@
          id="tspan5">élites</tspan></text>
     <text
        xml:space="preserve"
-       transform="matrix(0.2645833,0,0,0.2645833,6.5343888,36.834365)"
+       transform="matrix(0.2645833,0,0,0.2645833,1.8190429,-72.666446)"
        id="text40"
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect41);display:inline;fill:#000000;stroke:none;stroke-width:1"><tspan
          x="238.73633"
@@ -218,7 +218,7 @@
          id="tspan6">jury</tspan></text>
     <text
        xml:space="preserve"
-       transform="matrix(0.2645833,0,0,0.2645833,-3.097898,42.391454)"
+       transform="matrix(0.2645833,0,0,0.2645833,-7.8132439,-67.109357)"
        id="text41"
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect42);display:inline;fill:#000000;stroke:none;stroke-width:1"><tspan
          x="325.54883"
@@ -226,23 +226,23 @@
          id="tspan7">pétitions</tspan></text>
     <path
        style="fill:#fff6d5;stroke:#000000;stroke-width:0.264583;marker-end:url(#ArrowWide)"
-       d="m 39.321212,638.85233 12.596067,-9.44705"
+       d="m 34.605866,529.35152 12.596067,-9.44705"
        id="path43" />
     <path
        style="fill:#fff6d5;stroke:#000000;stroke-width:0.264583;marker-end:url(#ArrowWide)"
-       d="m 53.399168,650.5222 5.001381,-18.33837"
+       d="m 48.683822,541.02139 5.001381,-18.33837"
        id="path44" />
     <path
        style="fill:#fff6d5;stroke:#000000;stroke-width:0.264583;marker-end:url(#ArrowWide)"
-       d="m 72.293271,651.07793 -2.963783,-18.8941"
+       d="m 67.577925,541.57712 -2.963783,-18.8941"
        id="path45" />
     <path
        style="fill:#fff6d5;stroke:#000000;stroke-width:0.264583;marker-end:url(#ArrowWide)"
-       d="M 83.592682,641.63088 75.812758,630.14622"
+       d="M 78.877336,532.13007 71.097412,520.64541"
        id="path46" />
     <text
        xml:space="preserve"
-       transform="matrix(0.2645833,0,0,0.2645833,2.9510868,-12.320546)"
+       transform="matrix(0.2645833,0,0,0.2645833,-1.7642591,-121.82136)"
        id="text40-6"
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect41-0);display:inline;fill:#000000;stroke:none;stroke-width:1"><tspan
          x="238.73633"
@@ -258,7 +258,7 @@
          id="tspan10">tous les 3 mois</tspan></text>
     <text
        xml:space="preserve"
-       transform="scale(0.2645833)"
+       transform="matrix(0.2645833,0,0,0.2645833,-4.7153459,-109.50081)"
        id="text7"
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect8);display:inline;fill:#000000;stroke:none"><tspan
          x="206.70703"
@@ -266,15 +266,15 @@
          id="tspan11">validations</tspan></text>
     <path
        style="fill:none;stroke:#000000;stroke-width:0.264583;marker-end:url(#ArrowWide)"
-       d="M 64.467658,620.64731 64.359512,589.21318"
+       d="M 59.752312,511.1465 59.644166,479.71237"
        id="path31" />
     <path
        style="fill:none;stroke:#000000;stroke-width:0.264583;marker-end:url(#ArrowWide)"
-       d="M 64.413585,601.09177 48.305574,594.79371"
+       d="M 59.698239,491.59096 43.590228,485.2929"
        id="path32" />
     <path
        style="fill:none;stroke:#000000;stroke-width:0.264583;marker-end:url(#ArrowWide)"
-       d="m 64.413585,601.09177 18.572269,-7.9652"
+       d="m 59.698239,491.59096 18.572269,-7.9652"
        id="path33" />
   </g>
 </svg>

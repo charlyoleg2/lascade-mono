@@ -2,13 +2,13 @@
 <!-- Created with Inkscape (http://www.inkscape.org/) -->
 
 <svg
-   width="356.47482"
-   height="360.40588"
-   viewBox="0 0 94.317285 95.357378"
+   width="356.47485"
+   height="360.40594"
+   viewBox="0 0 94.317293 95.357394"
    version="1.1"
    id="svg1"
    inkscape:version="1.4.3 (0d15f75042, 2025-12-25)"
-   sodipodi:docname="svg_lascade.svg"
+   sodipodi:docname="src_constitution.svg"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns="http://www.w3.org/2000/svg"
@@ -23,9 +23,9 @@
      inkscape:pagecheckerboard="0"
      inkscape:deskcolor="#d1d1d1"
      inkscape:document-units="px"
-     inkscape:zoom="0.71417785"
+     inkscape:zoom="1.4283557"
      inkscape:cx="361.25455"
-     inkscape:cy="4506.5805"
+     inkscape:cy="3264.2429"
      inkscape:window-width="1853"
      inkscape:window-height="1131"
      inkscape:window-x="0"
@@ -35,8 +35,8 @@
     <inkscape:page
        x="0"
        y="0"
-       width="94.317284"
-       height="95.357376"
+       width="94.317291"
+       height="95.357391"
        id="page2"
        margin="0"
        bleed="0" />
@@ -170,14 +170,14 @@
      inkscape:label="Layer 1"
      inkscape:groupmode="layer"
      id="layer1"
-     transform="translate(-47.652084,-289.33755)">
+     transform="translate(-42.936733,-179.83676)">
     <rect
        style="fill:#ffffff;stroke:#ffffff;stroke-width:0.264583"
        id="rect33"
        width="94.052704"
        height="95.092804"
-       x="47.784374"
-       y="289.46985"
+       x="43.069027"
+       y="179.96904"
        inkscape:export-filename="parcours_elus.svg"
        inkscape:export-xdpi="96"
        inkscape:export-ydpi="96" />
@@ -186,18 +186,18 @@
        id="rect5-6-3-9-7-7-9-1-0-4"
        width="52.91666"
        height="13.229165"
-       x="53.578117"
-       y="294.87811" />
+       x="48.86277"
+       y="185.3773" />
     <rect
        style="fill:#5fbcd3;stroke:#999999;stroke-width:0.264584"
        id="rect5-6-3-9-7-7-9-1-0"
        width="52.91666"
        height="13.229165"
-       x="53.578117"
-       y="308.10727" />
+       x="48.86277"
+       y="198.60646" />
     <text
        xml:space="preserve"
-       transform="matrix(0.2645833,0,0,0.2645833,-16.489013,172.14183)"
+       transform="matrix(0.2645833,0,0,0.2645833,-21.204359,62.641019)"
        id="text3-0-7-9-0"
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect4-4-9-2-5);display:inline;fill:#000000;stroke:none"><tspan
          x="320.76562"
@@ -208,11 +208,11 @@
        id="rect5-6-3-9-7-7"
        width="52.91666"
        height="13.229165"
-       x="53.578117"
-       y="347.79474" />
+       x="48.86277"
+       y="238.29393" />
     <text
        xml:space="preserve"
-       transform="matrix(0.2645833,0,0,0.2645833,-18.309345,225.05845)"
+       transform="matrix(0.2645833,0,0,0.2645833,-23.024691,115.55764)"
        id="text3-6"
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect4-3);display:inline;fill:#000000;stroke:none"><tspan
          x="320.76562"
@@ -223,18 +223,18 @@
        id="rect5-6-3-9-7-7-9"
        width="52.91666"
        height="13.229165"
-       x="53.578117"
-       y="334.56558" />
+       x="48.86277"
+       y="225.06477" />
     <rect
        style="fill:#87cdde;stroke:#999999;stroke-width:0.264584"
        id="rect5-6-3-9-7-7-9-1"
        width="52.91666"
        height="13.229165"
-       x="53.578117"
-       y="321.33643" />
+       x="48.86277"
+       y="211.83562" />
     <text
        xml:space="preserve"
-       transform="matrix(0.2645833,0,0,0.2645833,-22.432094,185.38842)"
+       transform="matrix(0.2645833,0,0,0.2645833,-27.14744,75.887609)"
        id="text3-0-2-8"
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect4-4-1-9);display:inline;fill:#000000;stroke:none"><tspan
          x="320.76562"
@@ -242,7 +242,7 @@
          id="tspan3">Élus de Département</tspan></text>
     <text
        xml:space="preserve"
-       transform="matrix(0.2645833,0,0,0.2645833,-22.108868,212.46873)"
+       transform="matrix(0.2645833,0,0,0.2645833,-26.824214,102.96792)"
        id="text3-0-2"
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect4-4-1);display:inline;fill:#000000;stroke:none"><tspan
          x="320.76562"
@@ -250,12 +250,12 @@
          id="tspan4">Élus de Commune</tspan></text>
     <path
        style="fill:none;stroke:#000000;stroke-width:0.264583;marker-end:url(#ArrowWide)"
-       d="m 106.52796,351.2656 c 0,0 2.44366,0.0651 3.19818,-0.89497 0.63842,-0.81231 0.609,-2.19918 0.492,-3.3119 -0.0771,-0.73313 -0.30843,-1.5243 -0.76533,-2.01391 -0.76662,-0.82149 -2.92485,-1.13116 -2.92485,-1.13116"
+       d="m 101.81261,241.76479 c 0,0 2.44366,0.0651 3.19818,-0.89497 0.63842,-0.81231 0.609,-2.19918 0.492,-3.3119 -0.0771,-0.73313 -0.30843,-1.5243 -0.76533,-2.01391 -0.76662,-0.82149 -2.92485,-1.13116 -2.92485,-1.13116"
        id="path15"
        sodipodi:nodetypes="caaac" />
     <text
        xml:space="preserve"
-       transform="matrix(0.2645833,0,0,0.2645833,-0.35756645,-1.0726993)"
+       transform="matrix(0.2645833,0,0,0.2645833,-5.0729124,-110.57351)"
        id="text18"
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect20);display:inline;fill:#000000;stroke:none"><tspan
          x="421.64648"
@@ -267,22 +267,22 @@
          id="tspan6">avec son bilan</tspan></text>
     <path
        style="fill:none;stroke:#000000;stroke-width:0.264583;marker-end:url(#ArrowWide-56)"
-       d="m 106.52796,338.43677 c 0,0 2.44366,0.0651 3.19818,-0.89497 0.63842,-0.81231 0.609,-2.19918 0.492,-3.3119 -0.0771,-0.73313 -0.30843,-1.5243 -0.76533,-2.01391 -0.76662,-0.82149 -2.92485,-1.13116 -2.92485,-1.13116"
+       d="m 101.81261,228.93596 c 0,0 2.44366,0.0651 3.19818,-0.89497 0.63842,-0.81231 0.609,-2.19918 0.492,-3.3119 -0.0771,-0.73313 -0.30843,-1.5243 -0.76533,-2.01391 -0.76662,-0.82149 -2.92485,-1.13116 -2.92485,-1.13116"
        id="path15-4"
        sodipodi:nodetypes="caaac" />
     <path
        style="fill:none;stroke:#000000;stroke-width:0.264583;marker-end:url(#ArrowWide-56-5)"
-       d="m 106.52796,325.52926 c 0,0 2.44366,0.0651 3.19818,-0.89497 0.63842,-0.81231 0.609,-2.19918 0.492,-3.3119 -0.0771,-0.73313 -0.30843,-1.5243 -0.76533,-2.01391 -0.76662,-0.82149 -2.92485,-1.13116 -2.92485,-1.13116"
+       d="m 101.81261,216.02845 c 0,0 2.44366,0.0651 3.19818,-0.89497 0.63842,-0.81231 0.609,-2.19918 0.492,-3.3119 -0.0771,-0.73313 -0.30843,-1.5243 -0.76533,-2.01391 -0.76662,-0.82149 -2.92485,-1.13116 -2.92485,-1.13116"
        id="path15-4-4"
        sodipodi:nodetypes="caaac" />
     <path
        style="fill:none;stroke:#000000;stroke-width:0.264583;marker-end:url(#ArrowWide-56-7)"
-       d="m 106.52796,311.33749 c 0,0 2.44366,0.0651 3.19818,-0.89497 0.63842,-0.81231 0.609,-2.19918 0.492,-3.3119 -0.0771,-0.73313 -0.30843,-1.5243 -0.76533,-2.01391 -0.76662,-0.82149 -2.92485,-1.13116 -2.92485,-1.13116"
+       d="m 101.81261,201.83668 c 0,0 2.44366,0.0651 3.19818,-0.89497 0.63842,-0.81231 0.609,-2.19918 0.492,-3.3119 -0.0771,-0.73313 -0.30843,-1.5243 -0.76533,-2.01391 -0.76662,-0.82149 -2.92485,-1.13116 -2.92485,-1.13116"
        id="path15-4-8"
        sodipodi:nodetypes="caaac" />
     <text
        xml:space="preserve"
-       transform="matrix(0.2645833,0,0,0.2645833,10.683503,-0.78589099)"
+       transform="matrix(0.2645833,0,0,0.2645833,5.9681571,-110.2867)"
        id="text4"
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect5);display:inline;fill:#000000"><tspan
          x="161.38672"
@@ -298,7 +298,7 @@
          id="tspan9">tous les ans</tspan></text>
     <text
        xml:space="preserve"
-       transform="matrix(0.2645833,0,0,0.2645833,-16.708269,198.88839)"
+       transform="matrix(0.2645833,0,0,0.2645833,-21.423615,89.387579)"
        id="text3-0-9-3"
        style="font-size:14.6667px;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect4-4-6-2);display:inline;fill:#000000;stroke:none"><tspan
          x="320.76562"

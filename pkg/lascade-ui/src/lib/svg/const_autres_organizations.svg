@@ -8,7 +8,7 @@
    version="1.1"
    id="svg1"
    inkscape:version="1.4.3 (0d15f75042, 2025-12-25)"
-   sodipodi:docname="svg_lascade.svg"
+   sodipodi:docname="src_constitution.svg"
    xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
    xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
    xmlns="http://www.w3.org/2000/svg"
@@ -24,8 +24,8 @@
      inkscape:deskcolor="#d1d1d1"
      inkscape:document-units="px"
      inkscape:zoom="1.4283557"
-     inkscape:cx="329.04969"
-     inkscape:cy="2972.999"
+     inkscape:cx="361.25455"
+     inkscape:cy="3264.2429"
      inkscape:window-width="1853"
      inkscape:window-height="1131"
      inkscape:window-x="0"
@@ -124,17 +124,20 @@
      inkscape:label="Layer 1"
      inkscape:groupmode="layer"
      id="layer1"
-     transform="translate(-4.5515604,-777.17212)">
+     transform="translate(-4.5987139,-667.67133)">
     <rect
        style="fill:#ffffff;stroke:#ffffff;stroke-width:0.529167"
        id="rect73"
        width="148.55951"
        height="52.607101"
-       x="4.8161435"
-       y="777.43671" />
+       x="4.8632975"
+       y="667.93591"
+       inkscape:export-filename="autres_organizations.svg"
+       inkscape:export-xdpi="96"
+       inkscape:export-ydpi="96" />
     <text
        xml:space="preserve"
-       transform="matrix(0.2645833,0,0,0.2645833,0,22.225006)"
+       transform="matrix(0.2645833,0,0,0.2645833,0.0471535,-87.275805)"
        id="text66"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.6667px;font-family:sans-serif;-inkscape-font-specification:sans-serif;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect67);display:inline;fill:#000000;stroke:none"><tspan
          x="39.205078"
@@ -146,7 +149,7 @@
          id="tspan2">de citoyens</tspan></text>
     <text
        xml:space="preserve"
-       transform="matrix(0.2645833,0,0,0.2645833,35.042869,22.443217)"
+       transform="matrix(0.2645833,0,0,0.2645833,35.090026,-87.057594)"
        id="text66-5"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.6667px;font-family:sans-serif;-inkscape-font-specification:sans-serif;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect67-7);display:inline;fill:#000000;stroke:none"><tspan
          x="39.205078"
@@ -158,7 +161,7 @@
          id="tspan4">d'élus</tspan></text>
     <text
        xml:space="preserve"
-       transform="matrix(0.2645833,0,0,0.2645833,0.5291666,23.812507)"
+       transform="matrix(0.2645833,0,0,0.2645833,0.5763201,-85.688304)"
        id="text67"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.6667px;font-family:sans-serif;-inkscape-font-specification:sans-serif;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect68);display:inline;fill:#000000;stroke:none"><tspan
          x="476.07227"
@@ -166,7 +169,7 @@
          id="tspan5">Election</tspan></text>
     <text
        xml:space="preserve"
-       transform="matrix(0.2645833,0,0,0.2645833,0,22.225006)"
+       transform="matrix(0.2645833,0,0,0.2645833,0.0471535,-87.275805)"
        id="text68"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.6667px;font-family:sans-serif;-inkscape-font-specification:sans-serif;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect69);display:inline;fill:#000000;stroke:none"><tspan
          x="301.04492"
@@ -181,37 +184,37 @@
        id="rect70"
        width="32.231113"
        height="14.077957"
-       x="6.8537426"
-       y="795.95728" />
+       x="6.900897"
+       y="686.45648" />
     <rect
        style="fill:none;stroke:#008080;stroke-width:0.264583"
        id="rect70-0"
        width="30.193514"
        height="14.077957"
-       x="43.497128"
-       y="796.15509" />
+       x="43.544285"
+       y="686.6543" />
     <rect
        style="fill:none;stroke:#008080;stroke-width:0.264583"
        id="rect70-6"
        width="38.714382"
        height="14.077957"
-       x="77.677261"
-       y="796.41827" />
+       x="77.724419"
+       y="686.91748" />
     <rect
        style="fill:none;stroke:#008080;stroke-width:0.264583"
        id="rect70-0-7"
        width="32.231113"
        height="14.077957"
-       x="118.29739"
-       y="796.41992" />
+       x="118.34454"
+       y="686.91913" />
     <path
        style="fill:none;stroke:#008000;stroke-width:0.529167;marker-end:url(#ArrowWide)"
-       d="m 43.497127,794.03841 h 23.843517 l 3.854328,-13.53179"
+       d="m 43.544284,684.5376 h 23.843517 l 3.854328,-13.53179"
        id="path70"
        sodipodi:nodetypes="ccc" />
     <text
        xml:space="preserve"
-       transform="matrix(0.2645833,0,0,0.2645833,0.8329414,-42.233872)"
+       transform="matrix(0.2645833,0,0,0.2645833,0.8800949,-151.73468)"
        id="text70"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.6667px;font-family:sans-serif;-inkscape-font-specification:sans-serif;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect71);display:inline;fill:#000000;stroke:none"><tspan
          x="163.89844"
@@ -223,12 +226,12 @@
          id="tspan9">de proximité</tspan></text>
     <path
        style="fill:none;stroke:#ff0000;stroke-width:0.529167;marker-end:url(#ArrowWide-0)"
-       d="m 77.54497,813.00979 h 38.66018 l 3.85432,13.53179"
+       d="m 77.592127,703.50898 h 38.660203 l 3.85432,13.53179"
        id="path70-9"
        sodipodi:nodetypes="ccc" />
     <text
        xml:space="preserve"
-       transform="matrix(0.2645833,0,0,0.2645833,14.273396,-13.277377)"
+       transform="matrix(0.2645833,0,0,0.2645833,14.320553,-122.77819)"
        id="text71"
        style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:14.6667px;font-family:sans-serif;-inkscape-font-specification:sans-serif;writing-mode:lr-tb;direction:ltr;white-space:pre;shape-inside:url(#rect72);display:inline;fill:#000000;stroke:none;stroke-width:2"><tspan
          x="239.94336"
