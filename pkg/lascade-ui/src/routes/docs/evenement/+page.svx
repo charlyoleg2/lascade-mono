@@ -1,0 +1,36 @@
+---
+title: L'Evènement
+---
+
+# {metadata.title}
+
+## L'espace évènementiel
+
+![evenement_playground.svg](#lib/svg/evenement_playground.svg)
+
+Liste des organisateurs:
+
+1. collecteurs x36 (= 12*3)
+2. animateurs x3
+3. helpeurs x7
+4. professeurs x10 (= 2*5)
+5. infirmerie x3
+6. kids club x3
+7. buvette x3
+8. propreté x3
+9. pompiers x3
+10. sécurité x3
+11. technique x3
+12. coordination x3
+
+total: 70 = 36+10+7+9*3
+
+## Procédure du tirage au sort
+
+### Les étapes
+
+1. carte d'identité
+2. connections aux collecteurs
+3. certifications mutuelles
+4. calcul du hasard
+5. confirmation et contrôle des résultats

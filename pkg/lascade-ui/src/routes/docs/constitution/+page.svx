@@ -4,46 +4,13 @@ title: La Constitution
 
 # {metadata.title}
 
-## Procédure du tirage au sort
-
-### L'espace évènementiel
-
-![evenement_playground.svg](#lib/svg/evenement_playground.svg)
-
-Liste des organisateurs:
-
-1. collecteurs x36 (= 12*3)
-2. animateurs x3
-3. helpeurs x7
-4. professeurs x10 (= 2*5)
-5. infirmerie x3
-6. kids club x3
-7. buvette x3
-8. propreté x3
-9. pompiers x3
-10. sécurité x3
-11. technique x3
-12. coordination x3
-
-total: 70 = 36+10+7+9*3
-
-### Les étapes
-
-1. carte d'identité
-2. connections aux collecteurs
-3. certifications mutuelles
-4. calcul du hasard
-5. confirmation et contrôle des résultats
-
-## Constitution
-
-### Les entités de pouvoir
+## Les entités de pouvoir
 
 1. Jurys
 2. Elites
 3. Elus
 
-#### Jury
+### Jury
 
 Un jury est une assemblée de citoyens tirés au sort.
 Un jury détermine la volonté du peuple (Echantillon gaussien).
@@ -51,29 +18,29 @@ C'est la plus haute autorité des institutions.
 Lorsqu'un citoyen est tiré au sort, il a le devoir de participer à un jury et est indemnisé en conséquence.
 Après la mission accomplie, les anciens tirés au sort ne jouissent d'aucun avantage.
 
-#### Elite
+### Elite
 
 Haut-fonctionnaire ayant étudié cette science et ayant réussit les concours d'entrée à la fonction publique.
 Les élites proposent les lois et les projets. Puis, si ces-derniers sont acceptés par un jury, ils les mettent en oeuvre.
 Ils sont rémunérés de leur études jusqu'à leur retraite.
 Ils progressent dans leurs carrières en fonction des résultats de leurs projets évalués par leurs pairs et des jurys.
 
-#### Elus
+### Elus
 
 Membre d'une assemblée élues à la proportionnelle à partir de listes de candidats.
 Les élus sont les tribuns d'intérêts particuliers et incarne le pouvoir locale.
 Un élu commence toujours son parcours en tant que représentant de quartier.
 Après ce premier mandat, il peut canditer au prochain échelon afin que les électeurs puissent le juger sur ses résultats.
 
-### Les échelles territoriales
+## Les échelles territoriales
 
 ![const_echelle_territoriale.svg](#lib/svg/const_echelle_territoriale.svg)
 
-### Types d'organizations
+## Types d'organizations
 
 ![const_types_d_organizations.svg](#lib/svg/const_types_d_organizations.svg)
 
-### Pouvoir Législatif
+## Pouvoir Législatif
 
 Les travaux législatifs et les grands projects sont menés par le binôme *élites* / *jury thématique*.
 Les élites proposent. Le jury dispose.
@@ -81,19 +48,19 @@ Les élites proposent. Le jury dispose.
 ![const_parcours_elites.svg](#lib/svg/const_parcours_elites.svg)
 ![const_initiatives.svg](#lib/svg/const_initiatives.svg)
 
-### Pouvoir Local
+## Pouvoir Local
 
 ![const_parcours_elus.svg](#lib/svg/const_parcours_elus.svg)
 
-### Diplomatie
+## Diplomatie
 
 ToDo
 
-### Institutions organiques
+## Institutions organiques
 
 ![const_jury_permanent.svg](#lib/svg/const_jury_permanent.svg)
 
-### Calendrier
+## Calendrier
 
 ![const_calendrier.svg](#lib/svg/const_calendrier.svg)
 
@@ -103,17 +70,17 @@ ToDo
     - renouvellement des jurys permanents
     - nomination des nouveaux jurys thématiques
 
-### Autres organisations
+## Autres organisations
 
 Réflexions sur d'autres formes d'organisations.
 
-#### Mélange tirage-au-sort et élection
+### Mélange tirage-au-sort et élection
 
 Election de tirés-au-sort ou tirage-au-sort d'élus?
 
 ![const_autres_organizations.svg](#lib/svg/const_autres_organizations.svg)
 
-#### Volontaires
+### Volontaires
 
 Pour réduire le nombre de *jurys permanents*, on peut imaginer des jurys formés de volontaires d'autres jurys.
 

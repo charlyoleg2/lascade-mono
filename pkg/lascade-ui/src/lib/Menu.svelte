@@ -10,7 +10,7 @@
 
 <section class={{ bottom: bottom }}>
 	<a href={resolve('/')}>Citoyen</a>
-	<a href={resolve('/doc')}>Doc</a>
+	<a href={resolve('/docs')}>Docs</a>
 	<a href={resolve('/collecteur')}>Collecteur</a>
 </section>
 

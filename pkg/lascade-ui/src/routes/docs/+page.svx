@@ -1,0 +1,9 @@
+---
+title: Les documentations de Lascade
+---
+
+# {metadata.title}
+
+1. [La Constitution](/docs/constitution)
+2. [L'Evènement](/docs/evenement)
+3. [Le Protocole](/docs/protocole)
