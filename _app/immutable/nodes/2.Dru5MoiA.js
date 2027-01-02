@@ -1,0 +1,1 @@
+import{E as e,F as o,N as a,O as r,x as i}from"../chunks/DAeyzvXn.js";import{n,t}from"../chunks/BUhR19rr.js";var s=r(`<!> <pre class="svelte-1bpnej">Documentation</pre> <!> <!> <!>`,1);function c(r,c){var l=s(),u=a(l);n(u,{});var d=o(u,4);i(d,()=>c.children);var f=o(d,2);n(f,{bottom:!0});var p=o(f,2);t(p,{}),e(r,l)}export{c as component};
