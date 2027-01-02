@@ -1,8 +1,14 @@
+---
+title: La Constitution
+---
+
+# {metadata.title}
+
 ## Procédure du tirage au sort
 
 ### L'espace évènementiel
 
-![event_playground.svg](./svg/event_playground.svg)
+![evenement_playground.svg](#lib/svg/evenement_playground.svg)
 
 Liste des organisateurs:
 
@@ -61,23 +67,23 @@ Après ce premier mandat, il peut canditer au prochain échelon afin que les él
 
 ### Les échelles territoriales
 
-![echelle_territoriale.svg](./svg/echelle_territoriale.svg)
+![const_echelle_territoriale.svg](#lib/svg/const_echelle_territoriale.svg)
 
 ### Types d'organizations
 
-![types_d_organizations.svg](./svg/types_d_organizations.svg)
+![const_types_d_organizations.svg](#lib/svg/const_types_d_organizations.svg)
 
 ### Pouvoir Législatif
 
 Les travaux législatifs et les grands projects sont menés par le binôme *élites* / *jury thématique*.
 Les élites proposent. Le jury dispose.
 
-![parcours_elites.svg](./svg/parcours_elites.svg)
-![initiatives.svg](./svg/initiatives.svg)
+![const_parcours_elites.svg](#lib/svg/const_parcours_elites.svg)
+![const_initiatives.svg](#lib/svg/const_initiatives.svg)
 
 ### Pouvoir Local
 
-![parcours_elus.svg](./svg/parcours_elus.svg)
+![const_parcours_elus.svg](#lib/svg/const_parcours_elus.svg)
 
 ### Diplomatie
 
@@ -85,11 +91,11 @@ ToDo
 
 ### Institutions organiques
 
-![jury_permanent.svg](./svg/jury_permanent.svg)
+![const_jury_permanent.svg](#lib/svg/const_jury_permanent.svg)
 
 ### Calendrier
 
-![calendrier.svg](./svg/calendrier.svg)
+![const_calendrier.svg](#lib/svg/const_calendrier.svg)
 
 - 5 éléctions une fois par an
     - assemblées Quartier, Ville, Canton, Département, Région
@@ -105,10 +111,10 @@ Réflexions sur d'autres formes d'organisations.
 
 Election de tirés-au-sort ou tirage-au-sort d'élus?
 
-![autres_organizations.svg](./svg/autres_organizations.svg)
+![const_autres_organizations.svg](#lib/svg/const_autres_organizations.svg)
 
 #### Volontaires
 
 Pour réduire le nombre de *jurys permanents*, on peut imaginer des jurys formés de volontaires d'autres jurys.
 
-![volontaires.svg](./svg/volontaires.svg)
+![const_volontaires.svg](#lib/svg/const_volontaires.svg)
